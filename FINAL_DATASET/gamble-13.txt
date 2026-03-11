@@ -1,0 +1,5605 @@
+## 0001 | 5. Hare Caught by Hyaena. Hare Escapes
+Sounds special to the Fula language are:
+the implosive b
+the implosive d
+the implosive j
+= the sound of ng in sing
+= the sound of ni inonion =f
+= the sound of ch in child
+= a glottal stop
+as in English net
+Lal '! tt! fail
+" " " cap
+" " " far
+" " " neat
+" " " bead
+" " " note
+" " " road
+" 'Y Lai foot
+tt W tT shoe
+INTRODUCTION
+The Fulbe are a cattle-keeping people living in the savanna zone of West
+Africa (The Sahel}, numbering perhaps around 6 million people, and found over
+an area about 4000 kim long, and some 600 kIm in width, from the Atlantic Coast in
+the west to the Cameroons and Chad in the east. In some areas their way of life is
+predominantly migratory, as they move in search of water and pasture for their herds.
+In others they are settled in permanent villages, and combine both agriculture and
+cattle-keeping. In the general structure of their language there is a basic
+similarity throughout West Africa, though each region has developed its own dialect.
+In The Gambia itself there are a number of types of Fulbe, as various groups
+have migrated into the Gambia valley over a period of several centuries from differen
+directions. Many groups on the north bank are related to the Fulbe of Fuuta Tooro
+in Senegal. The Roroobe (Lorobo in Mandinka) who are found in the Upper River
+Province, particularly on the north bank, came from Bundu (Bondu) in the east. In
+the urban centres such as Banjul and Basse, and the suburban area of North Kombo,
+are found many Fulbe from Fuuta Jalon in Guinea. The group which forms the subject
+of the present work - the Fulbe of Kantora and Fulladu East - have a tradition of
+migration from Masina on the Niger river. They have long been settled fin The Gambia,
+and live in close association with neighboring Mandinka villages. These Fulbe are
+sometimes referred to as Firdu Fulbe, but there is a difference in dialect between
+them and other groups in the Casamance and Guinea Bissau who also call themselves
+Firdu Fulbe.
+My interest in the folktales of the Fulbe developed in 1975, after | had been
+translating various Mandinka tales , and was beginning to compile a new Fula-English
+] | use the term Fula (derived from Mandinka) as a convenient adjectival form,
+and to refer to the language.
+2 See Gambian Studies, Nos. 2-9.
+ij
+Dictionary.’ Mary Umah Baldeh from Saare Mansajang (Mansajangkunda) near Basse
+in the Upper River Province of The Gambia, was visiting San Francisco, and spent
+part of the summer helping me. | found that | needed additional texts to enlarge
+my vocabulary and suggested that she tell some traditional tales.
+In her home village most stories are told by women. These they tell at night
+to an audience of children, generally while engaged in some routine domestic chore,
+such as shelling peanuts. The men whom I have heard telling folk tales have
+generally been the sons of such women. The narrator goes on from one tale to
+another, with only a brief pause in between, but may be given a short rest by
+someone else who desires to contribute. Children may ask for a favorite tale -
+"Tell us such and such a tale.''
+Certain women are known above others for their knowledge of many stories,
+and their ability to elaborate the details and turn the presentation into a
+dramatic performance. The tales have a great deal of direct speech tn them-
+about one third - and a story teller imitates the voices of the various characters.
+Short songs are found in many tales, marking stages in the development of the story,
+or bringing about magical results, and in a few tales the songs actually form a
+greater proportion of the presentation than the prose. A skilled story teller
+varies her voice, and uses repetition, emphatic phrases, rhythmical prose, and
+onomatopoeic sounds to enliven the narrative and keep the attention of the audience.
+"He tasted them and cried 'cham, cham, cham'." (An exclamation of disgust.)
+"They squeezed him and squeezed him, and squeezed him and squeezed him for a
+long time....!!
+"The dogs were howling and barking, howling and barking, howling and barking,
+until in the end....!! "Hyaena came back, piirti, pfirti, piirti, piirti,
+piirti, piirti, ete.
+As the tales are generally told in semi-darkness, and as the hands of the
+narrator are often employed in other activities, it is primarily through her voice
+that the narrator holds the attention of the audience, and a good narrator
+generally produces a balanced structure to her story, and a very thythmical form of
+prose.
+1, Gambian Studies No. 12.
+Tales, however, do not exist in a fixed form which is memorized perfectly.
+A skilful story teller can expand or contract a tale, depending on his or her
+mood, and that of the audience. Children giving their version of a tale
+ususally provide only a bare outline ; an experienced adult can fill out the
+narrative with descriptive detail. But no two narrations - even by the
+same story teller - are ever identical, though the sequence of events and
+some key phrases remain much the same.
+All stories begin and end with set phrases. ''Tal taale (Here is a tale),
+ngonoodo buri ko alaa-no-don (Someone who was there is better than one who
+was not there), the ending formula being : ni footi (That's it), taalol
+dimaale (A tale of lies), di na yaha, di na arta (There it is going away,
+there it is coming back.) Sometimes an additional formula may be added
+"Tomorrow morning, if you go to the well, you will see beads there, pick
+them up. That's the very end."
+Interaction between the narrator and the audience {ts essential. One
+person responds with little grunts (uum-de) to each sentence. If the
+narrator forgets an essential point someone may remind her. If a sentence is
+ambiguous, a question may be asked. On the other hand she may have to
+stop in midesentence to deal with a small child, or respond to a visitor,
+and then pick up the story again where she left off.
+A characteristic form of many Fula tales is that an abnormal or unjust
+situation is created (a wife is unjustly divorced, the family cattle are
+mysteriously lost,etc.), there is a period of suffering ; the situation is
+remedied, generally through magical means (often with the help of a spirit
+or an old woman who has been befriended and treated with respect) by a
+member of the family (a child, a son who grows up, a mother) ; those who
+created the trouble are punished or shamed, and an ideal situation results
+with the people who suffered becoming rich and happy again.
+Some of the stories belong to a general West African tradition and find
+close parallels in the stories of other cultures (e.g. the Hyaena and Hare
+episodes). A number of tales have actual Mandinka or Mandinka-like songs in
+them, and suggest that there may have been borrowing, but the characters in
+the stories are Fulbe, speak as a Fula would speak, and the values expressed
+are Fula values.
+The advice of one's parents , if followed, leads to a reward, if ignored,
+to trouble (Tale 3}. Young men show themselves to be brave, protecting their
+girl friends against fierce animals and monsters (Tales 6 & 11), and are
+prepared to die for their love. Generous hospitality is shown even to those who
+have offended you (Tale 2). Strangers visiting are provided with water to
+drink, food to eat, and kola nuts to chew. A quarrelsome nature, exemplified
+by hyaena, leads to trouble (Tales 1 and 12-1). Greed (shown by Hyaena's
+greedy nature, and in the tale of the Greedy Husband) leads to the offender
+being shamed. Punishment- even death - follows the breach of a taboo (Tale 5).
+Telling tales about others or interfering in the affairs of others, brings
+severe punishment down on the head of the offender (Tales 6 and 9). Shame is
+constantly mentioned as a major sanction. In Tales 2, 7 and 9, the offenders
+are so shamed they turn into monkeys (i.e. their behavior [Is not that of humans
+but of animals), and in Tale 3 Hyaena is shamed by his incontinence.
+Some of the content depends on the sex of the story teller. When tales
+are told by women - and they are the major story tellers - women and girls are
+often the central characters. In Mary Baldeh's group of tales, the men, with
+few exceptions, emerge as rather poor characters. One King (Chief) unjustly
+divorced a pregnant wife, another marries a man and jis unable to discover
+the fact on his marriage night, while a thirdspends his time trying to shame
+his young wife. In the role of husband, the one who js a hunter does not know
+who is his best wife ; the farmer (Tale 7) beats his wife for failing to being
+becomes subservient to his wife who threatens to withhold sex, and refuses
+to help his daughter in trouble. The young men who take up arms to protect
+their girl friends (Tales 6 and 7) emerge in a better light, and sons
+faithfully perform their duties towards their mothers, by restoring the
+family herd of cattle (Tale 8), by destroying people who come to capture
+them (Tale 2), or, in one case, by accepting the role of daughter that the
+mother has chosen for him (Tale 9). Other roles which are briefly mentioned
+reflect expected behavior - a hunter reporting what he has seen to the King
+(Chief) (Tale 2), elders spending time at the village meeting place (Tale 2),
+and a very old man giving information about a past event (Tale 8).
+In regard to children, we find twins who can perform spectacular feats
+(Tale 2), and there is the idea that the family should consist of both sons
+and daughters (Tale 10), so that both the father and mother can receive
+appropriate help.
+Women are shown in various lights. Very old women may be spirits in
+disguise. One should help them, and in return they may provide magical help
+to those in trouble. But some old women are also busybodies who interfere
+and cause trouble (Tale 9). Pregnant women find themselves in situations
+where they need practical and magical help (Tales 2 and 11). The co-wife
+situation is one frought with jealousy (Tale 10, where Penda's co-wives are
+waiting to see her shamed), or outright hostility (Tale 4). Most stories
+have a mother as an important character, generally giving advice and help,
+but occasionally failing their child (Tale 11), or acting indirectly against
+her (Tale 5).
+The daily activities of women are frequently mentioned as part of the
+narrative - drawing water (pp. 21, 54, 76), sweeping (pp. 21, 54), cooking
+(pp. 21, 35, 54), growing rice (p.63), making sour milk (p.67), going to the
+herd (p.67), collecting fruit (p.69), cleaning calabashes (p.54), washing
+clothes (pp. 21, 32), washing small children (p.6}, taking food to husband
+at his farm (p.43).
+There are frequent references to the beauty of both women and children.
+The attractiveness of tattooed lips and gums (pp. 29, 58), and polished,
+pointed shining teeth (pp. 30, 58) are mentioned, as well as the great beauty
+of a smile (pp. 33, 58).
+The major animal characters follow the characterizations given by other
+West African peoples. Hare is small, but survives by his cunning, and outwits
+larger animals such as Hyaena. Hyaena represents the worst side of human
+nature, untrusting, greedy, quarrelsome, preying on the old and the weak-
+all of which lead him into trouble. Hippopotamus is fearsome, but is
+generally helpful to those in trouble. Lion, representing Royalty, comes to
+the aid of the <oppressed, but is not seen as a very intelligent character.
+Birds play the role of communicating information to humans.
+When | asked Mary Baldeh in San Francisco to tel? some stories this
+was in a very different context from the normal situation. The fact that |
+asked for a tale to be told in the day time was itself unusual, for stories
+are told only after dark, and it was felt to be wrong to tell such tales in
+the morning ! Secondly, as was previously mentioned, there is a great deal
+of interaction between the storyteller and the listeners, most of whom have
+already heard the tale many times before. If the story teller is at a loss
+for a word, or forgets a name, someone listening supplies it. !f a slip is
+made a listener may correct it. If a sentence is ambiguous, then a question
+may be asked to clarify it. {nm San Francisco, and hearing the stories for
+the first time, I could give no helpful responses when the narrator hesitated.
+Thirdly Mary Baldeh had been a long time away from her home village, studying
+first of all in Banjul, the capital of The Gambia, and later at college in
+the United States, and was trying to recall tales she had heard a long time
+words per minute} than that of the village storytellers (130 words per minute).
+which , from my point of view, made transcription easier. Generally the
+stories started slowly,.the pace gradually increased, and built up to a rapid
+pace for the climax.
+In the first group, told in San Francisco, (Nos. 1-7), a few corrections
+were made at the transcription stage - a line which had been omitted froma
+song was added , a few lines were rearranged in one narrative to provide a
+better sequence of thought, a correct intensive word was substituted for an
+erroneous one, and some hesitations (''the what's its name, the crocodile...
+It was not a crocodile...the hippopotamus." ) eliminated, but otherwise the
+texts follow the originals.
+After going to Washington, D.C., Mary Baldeh recalled more tales,
+and provided a cassette with five more stories (Nos. 8-12) in September
+
+## 0002 | 1975. Out of consideration for the fact that | was going to have to transcribe
+them alone, they were told at a slow deliberate pace - some 70 words per
+minute ~ about half the pace of normal storytelling. Later, when she came
+again to San Francisco on a visit, we were able to go over. the tape together
+and check both the Fula text and the translation. In preparing the final
+text of these stories, however, | have retained the corrections made by
+the narrator as she told the story, in order to illustrate the normal
+processes of correction.
+In a literate culture one becomes so used to seeing tidied up
+written versions of stories and speech, that one forgets that normal everyday
+speech is different from the written form. Grammatical errors,and half
+finished sentences are common in speech. A narrator may change sentence
+structure in mid-stream, or forget a word, and rather than slow down the
+rhythm and pace of narration, substitute the dumanin's (the what's its name)
+for names, nouns, and occasionally forgotten verbs. There is frequent repetition,
+which gives the narrator time to think out the next sequence. A vital point
+may have been missed out, so the storyteller backtracks to include it.
+Inconsistencies occur in the names of trees and animals mentioned, etc. In
+listening one does not perceive these as awkward, as one fs concentrating
+on what is being said at the moment, and anticipating what is to come. Only
+when one is reading a written version which reproduces every word that was
+said, do inconsistencies stand out.
+The work of transcription and translation aroused Mary Baldeh's own
+interest in the folktales of her home village, and when she returned to The
+Gambia for a vacation, she went to an expert story-teller to whom she had
+listened as a child, and recorded nearly a hundred tales. {| had the opportunity
+of listening to some of her cassettes, and was surprised to find that even
+the experienced story tellers were not perfect, forgetting names, changing
+grammatical constructions, and occasionally getting mixed up in their
+narratives !
+Mary Baldeh, recollecting the experts in her home village, was unduly
+modest about her ability as a storyteller, but the setting of her performance
+was very different from the normal situation, and when the tales are reduced
+to a written form, the performance aspect - which Is really the key difference
+between an average and an excellent story teller - disappears. In the end,
+when one compared her versions with those of other village story tellers,
+there was little to choose between them. It was found that sometimes she had
+elaborated and developed points that they had played down, and vice versa.
+From her own research it is hoped that she will eventually prepare her own
+book of tales. In the meantime, her own narratives provide a fascinating
+introduction, and deserve to be made known to a larger body of folklorists
+and linguists.
+
+## 0003 | HYAENA AND THE LITTLE GRANDMOTHER
+ngonoodo 6uri ko alaa-
+no don,
+fowrual waddu no he maamayel,
+tai di njahan no paase,
+kauri to laawol,
+fowru wi maamayel, (yo)
+"he, maama, hoto njata-ni 7?"
+maamayel wi dum |
+"mido yaha paa6e,"
+fowrual wi dum , yo,
+"hn, a-a, maama ,
+do paafe ma de kaadi,"
+nangi maamayel,
+iiri dum to loope,
+wi dum:
+"mi soofna ma do tawo,
+ha coofa, mi arti tan,
+mi nyaama ma,"
+awa. fowrual yahi,.
+yahi tan,
+maamayel iirti, iirti,
+immi,
+lootoyi haalaasi,
+yahi, tawi fowrual di
+fiia
+Here is a story.
+Someone who was there is better than
+one who was not.
+Hyaena quarreled with Little Granny.
+It happened that they were going to
+help (at a wedding)
+and met on the road.
+Hyaena said to Granny,
+"Hey, grandmother, where are you goir
+Granny said to hin,
+"T am going to help (at the wedding).
+Hyaena said to her,
+"Hn, no, grandmother,
+here your wedding help has stopped."
+He seized Granny,
+(and) buried her in the mud,
+(and) said to her:
+"T am softening you here for a while,
+until you are soft, as soon as I
+come back, I will eat you."
+Well then, Hyaena went off.
+As soon as he had gone,
+Granny dug around, dug around,
+rose up,
+went to wash herself clean,
+went off, and found Hyaena
+beating
+tamayel muudum to naale, his drum at the dancing place,
+fili kala , wi'a, yo, (and) as he beat, he sang:
+"dembete | pedje. dembete pedje, "“dembete pedje, dembete pedje,
+mido iir-no lofo am, I buried my muddy object,
+to caangol to." at the creek."
+awa. maamayel jumba dum , Well, Granny would dance for him,
+wi'a dum, yo, singing:
+"tegjete, tejete, tejete, "tejete, tejete, tejete,
+tejete, ; tejete,
+konko lofo jumbata ma do, it is muddy object dancing for you there,
+tejete, tejete, tejete, tejete, tejete, tejete,
+tejete tejete,
+konko lofo gumbata ma do," it is muddy object dancing for you there."
+fowrual fii baggel muudum Hyaena beat his little drum again
+kala, wi , yo, and sang:
+"dembete pedje, dembete pedje, "“dembete pedje, dembete pedje,
+mido iir-no lofo am, I buried my muddy object
+to caangol to," at the creek."
+maamayel wia, yo, Granny would reply:
+"tejete, tejete tejete, "tejete, tejete, tejete
+konko lofo jumbata ma do." it is muddy object dancing for you there."
+noon hiiro ngo ruuki In this way the evening was lively
+haa jemma , maamayel leeuti until night, Granny slipped away
+no feewi regel ni, very quietly,
+yahi, hooti, (and) went off (and) went home,
+woppi fowrual to faawo. (and) left Hyaena behind.
+fowrual ar-oy-i, Hyaena came back,
+laari-o-laari to iir no looked and looked where he had buried
+maamayel, Granny,
+hoto yiita dum, where he might see her,
+tai maamayeél yahii no. it happened Granny had gone.
+laari-o, aawti-o-aawti, He looked (and looked), dug around
+wi yo, and dug around, and (then) exclaimed:
+"he, ngéla maamayel noon "Hey, that Granny
+ngel yahi no njaka."
+ni footi,
+taalol dimaale
+di na yaha,
+di na arta,
+(July 1975 - San Francisco)
+has gone after all."
+That's the end,
+a story of lies,
+there it goes,
+there it is coming back.
+
+## 0004 | (2) THE CHIEF'S DIVORCED WIFE
+ngonoodo 6uri ko alaa no
+don,
+won no laamdo gooto,
+tami debbo muudum,
+awa, tai debbo laamdo ko
+reedu maundu,
+nyande wootere tan,
+yahi to kuurgal.
+dicc-oy-i to kuurgal tan,
+liiwal haawi to dou,
+wi dum:"Hn, liiwal am,
+hodum kaawan da ?"
+liiwal ngal wi dum, yo,
+"ko won to reedu ma ko,
+Buri ma ,
+6uri Bburdo ma,
+Suri gorko ma ,
+Buri 6Burdo dum,"
+wi cum, "hn, liiwal ¢
+dum de awa ko haawi,"
+naati to suudu,
+laamdo wi dum, yo,
+"hodum hen ngal liiwal wi-o ?"
+"ehe . kon fad am,
+ha mi joodo tawo."
+* Text should have liwal
+Someone who was there is better than
+one who was not there.
+There was once a chief, (King)
+(who) had a wife.
+Well, it happened that the chief's
+wife was pregnant.
+One day,
+she went to the back yard.
+She was going to urinate in the back
+yard, when a hawk made a sound above.
+She asked: "Eh, my hawk,
+what are you making a noise at ?"
+The hawk said to her:
+"What is in your belly
+is greater than you,
+is greater than your master,
+is greater than your husband,
+is greater than his master."
+She replied: "Eh, hawk,
+this is something that is puzzling."
+She went back into the house.
+The chief said to her:
+"What did that hawk say ?"
+(She replied) "Hey, wait till
+I sit down first." (Let me sit down
+first.)
+instead of liiwal.
+joodi, o wi dum:
+"hn, ngal liiwal di wi yo:
+‘ko won to reedu am ko,
+Buri kam,
+Buri 6burdo kam,
+Buri ma ,
+tt
+Buri 6burdo ma,'
+laamdo wi dum , yo,
+"he | aa, "
+wi dum "wona do galle am
+do,
+won'ta to galle am,"
+wi dum "Hasan,
+Ban gude made de,
+kaake made fou,
+yab, mi yaafima ma han,"
+debbo laamdo Bani caaungel
+muudum, ronndi , yahi, yahi,
+yabi, yahi, haa woddi.
+awa, ni tai naange di amna
+6466e muudum,
+naange di wuli cau,
+he ladde,
+saare nde tai di woddi..
+tan tin fidi dum,
+to leriinde ladde,
+naange di amna 6i665e muudunm,
+* x xe
+She sat down, and told him:
+"That hawk said:
+‘What is in my belly,
+is greater than me,
+is greater than my better,
+is greater than yau,
+greater than your better."
+The chief said to her,
+"Eh, no."
+and told her :"There is not to be in
+my compound there,
+what is greater than I
+shall not be in my compound.
+He said to her "Hurry,
+take your clothes,
+all your baggage.
+Go, I divorce you."
+The wife of the chief took her bundle
+put it on her head, went, went,
+went, went, far off.
+Well, it happened the sun was making
+its children dance, +
+the sun was very hot,
+in the bush.
+The town was far off
+Then the pains of childbirth struck
+her in the middle of the bush.
+The sun was making its children dance
+The order of the lines has been slightly rearranged.
+i Refers to the shimmering of the sun in the mid-day heat.
+tin fidi dum , wii, yo: When the pains of childbirth struck
+her, she said:
+"he. Alla am, "wii yo: "Oh, my God," She said:
+"min hono mbada mi han 7?" “What shall I do now ?"
+wii yo "wona doudi, She said: "There is no shade,
+wona ndiyam, there is no water,
+wond gosi, there is no pap (food)
+wona hai huunde, there is nothing, j
+min tan he ladde," only me and the bush (wilderness).
+awa, ni, wi noon tan, Well, as soon as she had spoken thus,
+don leggii biri-barayi fudi, a large shady tree sprang up there,
+wadani do doudi, (and) made shade for her there,
+seunde fetti don, a spring burst out there, '
+ndiyam dam Sulli. (and) water came flowing out. '
+| awa, jippi don, Well, she gave birth there,
+he6i ciutakony (didony), and had twins (two)
+cukeyel gorel he cukayel de'el, a boy and a girl,
+cukayel gorel ngel jibindina the boy was born with |
+he cawel kalei, a little silver rod,
+(cukayel) de'el ngel the girl
+jibindina he jawel kalei, was born with a little silver bracele
+awa, ni, no joodi don, Well, she sat there,
+di looti 6i66e muudum ha and washed her children until
+pare , yarti ndiyam, they were ready, gave them water to
+noon tan, huSeere molanteende qdrink. At that moment, a wonderful i
+Alla dari don. house stood there. i
+kala ko njid da he aduna di Everything you would want in the worl '
+he nder nde hu6eere nde, was in that house.
+* Both aduna and adduna are heard,
+nattiri ton he 6i66e muudum.
+wadani hoore mun gosi,
+defani hoore muudum,
+wulni reedu muudum,
+awa , ni, woni don kany he
+6i66e muudun,
+ke6i maccuuée , ke6i kalei,
+keBi nyammi , goro,
+huunde kala ko nyaamete,
+fou tai di tami.
+awa, don wonti ca‘'el
+mbeidungel.
+cukalony kony ngoni don.
+nyande wootere, dana iw-oy-i
+to saare laamdo ,
+di radda, ari haa don,
+yeh | kany Siutoraani no
+wondema saare di don,
+meeda don yiide saare.
+yii nde saare don,
+yii kony cukalony
+di mbeidi ha di nin pija.
+hootito to saare, wi:
+She went in there with her children.
+There was pap that made itself,
+and cooked itself,
+warmed her stomach.
+Well, she was there with her
+children.
+They had slaves, they had money,
+they had food, kola nuts,
+every thing to eat,
+-she had everything.
+Well, it became a pretty little
+village there.
+That's where the children were.
+One day a hunter went out
+from the chief's town,
+hunting, and came as far as there.
+Heh, he could not remember
+a village ever having been there,
+he had never seen a village there.
+He looked at the village there,
+he saw those children,
+how pretty they were, playing.
+He returned to the town, and said:
+“he, laamfo, min noon anndu han "Chief, I do not know
+ko njii mi, kono dum di
+nin kam haawi,"
+wi yo: "mido yi'i saare,
+nden saare ko an tan foti
+what I saw, but it astonished me."
+He said:"I saw a village,
+that village only you should
+dum wood, possess it.
+mido yi'i cukalony, I saw children,
+kony cukalony , those children,
+ko an tan foti dumen woodde. it is you alone who should have them.
+laamdo wii dum: "“eeyi ?" The chief said to him ''Yes ?"
+wii dum: "ha," He said "It is so."
+awa. laamdo fi'i tamulde muudum. Well, the chief beat his drun,
+, to call people together)
+subi yimbe teemedere , picked a hundred people,
+okki dumen puci, wii dumen: gave them horses, said to them:
+"njahe , ngadda noon kam "Go, bring those children for me."
+kony cukalony,"
+awa. ko ni, pe njahi, Well, then, off they went.
+tai cukayel ndeyengel kany ko It happened that the little girl
+to dou hu6eere to, fijata, was on top of the house, playing,
+cukayeél gorel ngel the little boy
+fija to lei, was playing on the ground.
+awa, cukayeél ndeyengel no So, the little girl, who was
+woniri to dou hu6feere to, on top of the house,
+yi'i sollaaru ndu, puci di saw the dust which the horses were
+ko mbadi to dan saare to, making on the edge of town,
+di ngara, as they came.
+awa, fudi yim-de, wi yo: Well, she began to sing:
+" kuntindali, maniyango "Kuntindali, maniyango,
+kuntindali, maniyango, kuntindali, maniyango,
+keme duniya fara, aman is breaking up the world,
+a yi'i koy buru-buru nata, you see buru-buru has come,
+bara-bara nata, , bara-bara has come,
+kuntindali, maniyango kuntindali, maniyango,
+keme duniya fara, " i aman is breaking up the world."
+The song is in the Mandinka language, but is somewhat obscure in parts.
+a yi'i is Fula.
+awa , cukayel gorel ngel to
+lei suudu to, nani dum,
+mbo wii yo:
+" E, mba , kurto di nna,
+kurtin.koyo di nna,
+mba de, e mba, nafo di nna,
+nafin koyo di nna, mba de,
+a yi koy buru-buru nata,
+bara-bara nata, .
+keme duniya fara,"
+awa, ni, inna mum okki dum
+manna mum , he cawel muudum,
+yahi sakkit-oyi neélaase
+laamdo,
+yotti hauri he mu'en,
+memiri dumen gooto, gooto,
+gooto, gooto,
+puci di, heli koide de,
+he yuli gite de,
+yim6e 6e ,fokki dumen,
+woini dumen ,
+wadi dumen ko huunde kala,
+acci gooto, wi dum,
+sia yahi, mbi'a laamdo , yo:
+minén wona ni min ngarirante,
+wona min ni tan."
+awa, o neddo gooto, tai
+Seidaase fiu maayi,
+he puci muen,
+hooti, yahi, wi yo laamdo:
+Well, the little boy
+below, heard her,
+and sang:
+"Oh, mother, give me my trousers,
+give me my white trousers,
+Oh,mother, mother, give me my hat,
+give me my white hat, mother,
+do you see that buru-buru has come,
+bara~bara has come,
+aman is breaking up the world."
+Well, his mother gave him
+his hat and his little staff,
+and he went to meet the people sent
+by the chief.
+He got there and met then,
+and struck them one by one,
+one by one,
+he broke their legs,
+the horses,
+and put out their eyes,
+the people, he blinded them,
+and crippled them,
+did everything to them.
+He left one, and said to him:
+"When you go, tell the chief,
+it is not in this way that people
+should come for us, we are not
+ordinary."
+Well, that one person,as
+all the rest had died,
+along with their horses,
+went home, and told the chief:
+"he, laamdo, min noon yngel
+cukayel wi mi wia ma, yo:
+ka'en wona ni ngarirante,"
+laamdo fii tamulde muudum
+titi, Bani temelle jowi
+yinée , okki dumeén puci,
+wi dumen: "njahe ngadden
+kony cukalony-
+kony noon kony cukalony
+nganda koo'e muen.”
+awa, ni titi,
+dum woni lappacii
+molanteeni Alla,
+titi cukayel ngel yii dumen
+di ngara tan, wi yo:
+"kuntindali, maniyango.
+keme duniya fara,
+a yi'li koy buru-buru nata,
+bara-bara nata,
+keme duniya fara,
+cukayel gorel ngel wi yo:
+"e, mba, kurto di nna,
+kurtin. *koyo di nna,
+mba de, e mba,
+nafin koyo di’ nna, mba de,
+a yi koy buru buru nats,
+bara-bara nata,
+kuntindali, maniyango ,
+keme duniya fara.
+titi sakkitoyi dumen ,
+memiri dumen gooto-gooto,
+gooto-goocto, puci 00,
+nafo di nna,
+"Oh, chief, that little child
+told me to tell you that
+it is not in this way that
+they should be taken.
+The chief beat his drum
+again, took five hundred
+people, gave them horses,
+told them, "Go and bring
+those children -
+those children
+do not know themselves."
+in this way again,
+Well, then,
+it was a wonderful long line.
+Again as soon as the child saw them
+coming, she sang:
+"Kuntindali, maniyango,
+aman is breaking up the world,
+you see buru-buru has come,
+bara-bara has come,
+a man is breaking up the world.,
+The little boy sang:
+"Oh, mother, give me the trousers,
+give me the white trousers,
+mother, mother, give me the hat,
+give me the white hat, mother,
+you see that buru-buru has come,
+bara-bara has come,
+a man is breaking up the world."
+Again he went to meet them,
+touched them one by one,
+one by one, the horses,
+yimbe 00, fiu maai'i,
+heddi gooto, dokki gite
+mum didi de fiu,
+yuli dumen,
+heli koide de,
+wi dum; yo:
+"yah, mbia laamdo, yo:
+‘mineén wona ni min
+ngarirante,"
+awa, on boddi, boddi,
+ha yottii,
+yo, "he laanda,min noon
+ngeél cukayel ko ni wadi kam,
+hai neddo heddaaki,"
+awa , laamdoloobt, looéi,
+fi'i tamulde muudum ,
+noon tan di nela nulaa6e
+muudum ,
+ha saare muudum desi huuéde,
+heddi yim6e dantan.
+awa , wi yo: "he , awa, kony
+noon cukalony, fado min he
+hoore am mi yahana dumen,"
+waa6i pucu muudum kany he
+batulaa6be muudum ,
+njabi, kaini he saare nde
+tan, he sollaaru muen ndu tan,
+cukayel ngel titi wi yo:
+the people, all died.
+There remained one, he put out
+both his eyes,
+he pierced them
+broke his legs,
+said to him:
+"Go, tell the chief,
+it is not thus that we should
+be brought."
+Then that person crawled, and
+crawled, until he reached (home),
+and said "Oh, chief, this is what
+that child has done to me,
+not a person remains."
+Well then, the chief was very angry,
+and beat his alarm drum,
+and sent his messengers,
+until his town was nearly empty, (and
+there remained only a few people.
+Well then, he said "Well, those
+children, wait I myself will go
+for them. (i.e. let me myself go...)
+He mounted his horse, along with
+his attendants,
+and went off, and as soon as they
+were in sight of the village, with
+their dust, the child again sang:
+"kuntindali, maniyango,
+keme duniya fara,
+a yii koy buru~buru nata
+bara-bara nata, ,
+keme duniya fara,
+cukayel gorel neel wi yo:
+"e, mba, kurto di nna,
+kurtin.koyo di nna,
+mba de, e mba,
+nafo di nna ,
+nafin koyo di nna, mba de,
+a yil Koy buru-buru nata,
+bara-bara nata,
+keme duniya fara,"
+titi sakkitoyi dumen,
+siko do wi di nin mema
+pucu laamdo ngu tan,
+on wi dum, "ba, mi tuubaniima,
+mi ittii manna,"
+wi dum: "minen ko jam tan
+min ngarani, wonaa hare,"
+awa , wi dum, "he , ba ,
+bisimila, bisimila mada,
+ha Bura ma welande to moodon.”
+wi dum: “mi andaa no ko jam
+addi on,
+si mi andu no han, mi watta
+no ko mbad mi ko.”
+wi dumen: "njotte,'
+njottii.
+awa, ndefana, nyaami,
+okki dumen goro, dyakki,
+"Kuntindali, maniyango,
+aman is breaking up the world,
+you see that buru-buru has come,
+bara-bara has come,
+aman is breaking up the world."
+The little boy sang:
+"Oh, mother, give me my trousers,
+give me my white trousers,
+Oh, mother, mother,
+give me my hat,
+give me the white hat, mother,
+you see that buru~buru has come,
+bara-bara has come,
+aman is breaking up the world."
+Again he went to meet them,
+but just as he was about to touch
+the horses of the chief,
+the chief said to him: "Father, I
+ask your pardon,
+I take off my hat."
+He said " We come only in peace,
+it is not war."
+Then (the boy) said to him, "Well,
+father, ;
+welcome, you are welcome,
+until you like it better than your
+own home."
+He said to him: "I did not know that
+you brought peace,
+if I had known that, I would not
+have done what I did.”
+He said to him " Come near."
+They approached.
+Well then, food was cooked,(and) they
+ate. He gave them kola nuts, and they
+chewed them.
+awa , ha nyalli, wi dum:
+"ba, mau6e wor6e noon ko
+to banta nyalloyta de,"
+wii dum yo: "njahen to
+banta nyalloyen,"
+"awa . Lu
+laamdo wi dum:
+awa , cukayel gorel yngel
+wi dum , yo:
+"ar, mbaden cokki.~ba."
+wi dum: "awa,"
+njoodii, di cokka ,
+"ba, sokku do, mi sokka do,"
+wi dum: "inna am yah no
+to kuurgal,"
+wi dum "ba, sokku do ,
+mi sokka do,"
+wi dum: "liiwal haawi to dou,"
+wi dum: "ba, sokku do,
+mi sokka do ."
+"mba, liiwal haawi,
+bd
+wii dum:
+ba, sokku do, mi sokka do,"
+wi dum: “inna lamdi dum
+ko haawani,"
+wi dum: "ba sokku do,
+mi sokka do,"
+Well, when it was the middle of
+the day, he said:
+"Father, the elders go to the
+bantaba! to spend the day."
+He said to him: "Let us go to
+the bantaba to pass the day."
+The chief said to him:
+They went to the bantaba.
+So, the little boy
+said to him:
+"Come, let us play chokki,
+He replied: "All right."
+They sat down and played.
+(The child) said to him:
+"Father, you move here,
+He said: 'ly mother went to the
+back yard."
+He said "Father, you move here,
+"Very well."
+father."
+He said "" The hawk made a noise above
+He said "Father, you move here,
+He said: "Father, the hawk made a
+noise.
+Father, you move here, I move here."
+He said: ‘My mother asked it
+what it was making a noise at."'
+He said: "Father,
+you move here,
+1 A platform under a shady tree in the middle of the village where people gather.
+2 <A game like draughts (checkers) played with hittle sticks stuck in the ground.
+wi dum: "inna am, liiwal
+ngal wi dum,"
+wi dum: "ba, sokku do ,
+mi sokka do,"
+"ko won to reedu makko
+Suri ma.
+Buri Surdo ma ,
+6uri gorko ma ,
+Buri 6urdo dum."
+wi dum: "ba | sokku do,
+mi sokka do,"
+wi dum: “inna am natti
+to suudu tan,"
+wi dum: "mba , sokku do,
+mi sokka do.
+lamdi da dum hodum liiwal
+ngal wii."
+wi dum: "ba, sokku do,
+mi sokka do,"
+wi dum: "inna am haalani ma.
+ba, sokku do,
+mi sokka do,
+mbi da: inna am wontaa
+to suudu ma ,
+ndeeni da dum,"
+wi dum: "ba, sokku do,
+mi sokka do,
+yo, inna am yahi to ladde ,
+He said: "My mother, the hawk
+told her."
+He said: "Father, you move here,
+T move here,"
+"What is in her belly
+is greater than you,
+is greater than your superior,
+is greater than your husband,
+is greater than his superior."
+He said: "Father, you move here,
+He said "As soon as my mother
+entered the house again,"
+He said:"Father, you move here,
+I move here.
+You asked her what the hawk
+said."
+He said: "Father, you move here,
+He said: 'My mother told you,
+Father, you move here,
+I move there.
+You said my mother should not remain
+in your house,
+and drove her away."
+He said "Father, you move here,
+I move here.
+My mother went to the bush,
+naange di wuli." The sun was hot."
+wi dum: "ba, sokku do, He said: "Father, you move here,
+mi sokka do,” I move here."
+wi dum: "minen, He said: ''We,
+min 6e njiiaase , whom you see,
+ba, sokku do , mi sokka do, Father, you move here, I move here,
+ko minén ndeeni no da, it is us you drove away,
+inna amen ndeeni no da," it is our mother you drove away."
+wi dum: "ba | sokku do, He said: "Father, you move here,
+mi sokka do," I move here."
+wi dum: "siko noon joo He said: "But now you
+a yi'i, see,
+ba, sokku do , mi sokka do, Father, you move here, I move here.
+Mine€n Buri ma , We are greater than you,
+minén Buri Surdo ma, we are greater than your superior
+minén 6uri inna am, we are greater than my mother,
+minén Suri 6urdo dum," we are greater than her superior.
+wi dum: "ba, sokku do, He said: "Father, you move here,
+mi sokka do." I move here."
+awa, ko ni, laamdo o hersi, Well, in this way, the chief was
+ashamed,
+wi di nin lattito waandu and was going to change into a monkey
+tan, cukayel gorel ngel but the little boy
+nangi dum , wi dum caught him, and said to him,
+"hani, ba," "No, father."
+wi dum "ko waasi-o~-ko-waasi, He said : "Whatever happens,
+ko a ba amen tan, you are still our father.
+joo joo o, min ngokki ma , Now, we give you the (village
+saare nde, ko an woni laamdo,
+minén ko min cukalony maada."
+awa , ko ni foti fotondoroc,
+taalol dimaale ,
+di na yaha
+di na arta,
+(July 1975: San Francisco)
+the village, for you are the chief,
+and we are your children."
+That's the very end.
+A tale of lies.
+there it is going,
+there it is coming back.
+
+## 0005 | (43) HYAENA AND PIGEON
+ngonoodo 6uri ko alea-no-
+don,
+di won no debbo gooto,
+di wie Cardi,
+awa, fowrual kany he purayel
+mbi yo da66-oy-at o debbo.
+Cardi noon, gorko doode he
+daBb6boyde dum,
+wonat ta nyamaani, yaraani,
+ko juuti, ha yotta no dum,
+gom on si yottima noon,
+ko Sidete,
+si 6idaama han,
+hai kanyel, hai doodel
+fota funntinde,
+awa , ni, fowru he purayel
+nauyi.
+njahi, saare do njotti kala,
+purayel wia yo:
+"ferelele-ferelele , kulele,
+inna am he ba am,
+ferelele, kulele,
+mbi no mi wi de,.
+ferelele, kulele,
+Cardi woni debb'am,
+ferelele, kulele,
+mi nyam'taa, mi yarataa,
+ferelele, kulele,
+ferelele, ferelele, kulele,
+Here is a story.
+A person who was there is better
+than one who never was there.
+There was once a woman,
+who was called Chardi.
+Well, Hyaena and Little Pigeon
+said they would go and seek for that
+wife. As for Chardi, the man seeking
+her,
+should not eat, should not drink,
+for the length of time it took to
+reach her.
+When the person gets there,
+he is squeezed.
+When squeezed,
+not a drop of urine, not a piece of
+excrement, should come out.
+Well, Hyaena and Pigeon set out,
+and went off, and each town they
+reached, Little Pigeon would sing:
+"Ferelele-ferelele kulele,
+My mother and my father,
+Ferelele, kuiele,
+Told me that
+Ferelele, kulele,
+Chardi will be my wife,
+Ferelele, kulele,
+I will not eat, I will not drink,
+Ferelele, kulele,
+Ferelele, ferelele, kulele.”
+fowrual wi'a yo:
+"kunu nukut, kunu nukut juwaane,
+inna am he.ba am,
+kunu nukut, juwaane,
+mbi no mi wi de,
+kunu nukut, juwaane,
+mi yaha to.dou to,
+kunu nukut,.juwaane,
+mi nyamataa, mi yarataa,
+kunu nukut, juwaane,
+Cardi woni debb'am,
+kunu nukut, juwaane,
+kunu nukut,
+kunu nukut, juwaane."
+Awa.
+, noon, yim6e mbia yo:
+"He, onon noon on potaani
+tt
+nyaamde de!
+fowru wi'a purayel yo:
+"fad'am do, ha mi ara,
+mido do anduno neddo gooto,
+kaau am di don,
+fad am ha mi laar-oy-a dum,"
+purayel fada dum,
+fowrual yaha , okke nyammi,
+nyaama ha deeringii heewa,
+arta , wi'a purayel yo:
+"njehen,"
+njaha,
+purayel nyamaani, yaretaaki,
+fowrual noon tan wadi,
+kala saare nde njotti,
+fowrual leeuto,
+yahi nyaamoya,
+ha deeringii heewa, arta,
+Well, Hyaena sang:
+"Kunu nukut, kunu nukut, juwaane,
+My mother and my father,
+Kunu nukut, juwaane,
+fold me,
+Kunu nukut, juwaane,
+E should go to the upland,
+Kunu nukut, Juwaane,
+I should not eat, I should not drink
+Kunu nukut, juwaane,
+Chardi will be my wife,
+Kunu nukut, juwaane,
+Kunu nukut,
+Kunu nukut, juwaane."
+Well, then, people said:
+"You must not
+eat."
+So, that's the way it was.
+Hyaena would say to Little Pigeon
+"Wait for me here until I come,
+I used to know a person here,
+My uncle is here.
+Wait for me until I go and see him."
+Little Pigeon would wait for him.
+(and) be given food,
+Hyaena would go,
+(and) would eat until his big stomach
+was full,
+would come back,
+and say to Pigeon:
+"Let us go on."
+They would go,
+Little Pigeon did not eat, did not
+drink, Hyaena however continued in t
+same way.
+Every town that they reached,
+Hyaena would slip away,
+and go to eat,
+until his big stomach was full,
+and then come back.
+ni, njotti to saare Cardi en, When they reached Chardi's place,
+njotti to banta, they went to the (village) meeting
+Purayel wi yo: place. Little Pigeon sang:
+"ferelele ferelele kulele, "Ferelele, ferelele, kulele,
+inna am he ba am, My mother and my father,
+ferelele-kulele, Ferelele, kulele,
+mbi no mi wi de. Said to me,
+ferelele kulele, . Ferelele kulele,
+no mi ya to dou.to, That I should go to the uplands,
+ferelele kulele, Ferelele kulele,
+mi nyamataa, mi yarataa, I should not eat, I should not drink,
+ferelele, kulele, Ferelele kulele,
+Cardi woni débb‘am, Chardi will be my wife,
+ferelele kulele, . Ferelele,kulele
+ferelele ferelele , Ferelele,ferelele,
+kulele,"” Kulele."
+ha, nii. So, that's the way it was.
+Fowrual wi'a yo: Hyaena sang:
+"kunu nukut, kunu nukut, "Kunu nukut, kunu nukut,
+juwaane 5 ; Juwaane,
+inna'm he ba am, My mother and my father,
+kunu nukut, juwaane, Kunu nukut, juwaane,
+mbi no mi wi de, Said to me,
+kunu nukut, juwaane, Kunu nukut, juwaane,
+no mi yah .to dou to, I should go to the uplands,
+Kunu nukut,. juwaane, . Kunu nukut, juwaane,
+mi nyamataa, mi yarataa, I should not eat, I should not drink
+kunu nukut, juwaane, Kunu nukut, juwaane,
+Cardi woni .debb'am, Chardi will be my wife,
+kunu nukut, juwaane,"” Kunu nukut, juwaane."
+awa, ni, mbie yo: Well, they said:
+"Bisimila , moodon, "In the name of God (welcome),
+njotte," come near (approach)."
+njottina, awa, to galle They were made to enter Chardi's
+Cardi-én, compound,
+wia yo: "awa, han noon They were told: "Well, today
+on 6Biidete,” you will be squeezed."
+awa, ni, nangi purayel, Well then, they took Little Pigeon,
+Siidi dum, 6iidi dum, and squeezed him, squeezed him,
+Biidi dum, 6biidi dum, squeezed him, squeezed him,
+haa fooyi. for a long time.
+
+## 0006 | l. Biddi etc. possibly instead of 6iid.
+Purayel hanyaani, Little Pigeon did not urinate,
+suulaani, did not defecate.
+awa , fowrual nangaa , Well, Hyaena was taken,
+6biida tan, and as soon as he was squeezed,
+saare dula o fou hebbini the whole place was filled,
+kamaaji he kamaaji, every latrine,
+fou luu6i doodi. everywhere stank of excrement.
+yimbe 6e mbi yo: The people said:
+"Awa, purayel , ko an "Well, Little Pigeon, it is you
+jii no Cardi," who has Chardi."
+ni footi, fotondoroc, That is the very end.
+taalol dimaale, A story of lies,
+di na yaha, There it is going away,
+di na arta, there it is coming back.
+purayel hooddi he debbo Pigeon went home with his wife.
+muu dum , fowrual fouti. Hyaena rested.
+(July 1975. San Francisco.)
+
+## 0007 | THE HUNTER AND HIS DOcS.
+ngonoodo Buri ko alaa no don,
+dana gooto won no,
+tam no reuse dido ,
+Njidangel he Nganyangel.
+Nganyangel kany wada no kala
+ko watte to nder galle to,
+Njidangel hai tuus watta,
+tai gorko mueén he
+kany 6Bburi yidde,
+rogga Nganyangel,
+nela dum ,
+dyatto dum, o huunde kala.
+Ganyangel ko kala ko watte,
+ko kany watta,
+kany defata, kany dyoogata,
+kany fittata, kany lootata,
+Njidangel watta hai huunde,
+Dana o noon, tai di nin
+tami dawaadi keeudi.
+bimmbi kala, dawa to ladde
+kany he dawaadi muudum,
+njaha ndadd-oy~a,
+mbara kulle ladde ha heewa,
+artira to saare,
+Here is a story.
+One who was there is better than one
+who was not there.
+There was once a hunter,
+who had two wives,
+one calted Little Loved One, one
+called Little Hated One.
+Hated One used to do everything
+that had to be done in the compound.
+Loved One used to do nothing at all,
+because their husband
+loved her the most.
+(Little Loved One) would strike Littl
+would send her on errands,
+Hated One,
+would curse her, would do everything
+to her.
+Hated One would do whatever had to be
+done,
+she would cook, draw water,
+she would sweep, and wash clothes.
+Loved One would do nothing at all.
+As for the hunter, he happened
+to have many dogs.
+Every morning, he would go early into
+the bush with his dogs,
+and go hunting.
+They would kill very many forest
+animals, and come back to the village
+suBo 6ellere nde, okka dum
+dawaadi mun di, din dyakka,
+awa. ni
+nyande o nyande
+o dana yaha to nder ladde ,
+wara de kulle ladde,
+nyande wootere, kulle ladde
+de kauriti, mbi yo:
+"he , anndu noon, sien
+peeujanaani |
+o dana han o humnani en,"
+awa, mbi yo "Jo, noon,
+€n padat ha ara,
+ha nyande ara ban,
+on nyan noon (dumanina) ,
+€n barat dum,"
+ni peeujani dana o,
+on nyan noon, dana o doode
+wakkade giddi muudum,
+wi dumén yo: wi
+Njidangel he Nganyangel,
+(wi dumen, yo: )
+"dawaadi am di han,
+mi naSorta dumen.
+nganndo noon,
+wota no mbo udditi
+dumen to cuurel muen to, "
+he would pick the fat meat, and give
+it to his dogs to eat.
+Well, thus, every day
+this hunter would go into the bush,
+and kill those wild animals.
+One day, the wild animals
+got together, and said:
+"Hey, you should know, if we
+do not make a plan against him,
+this hunter will finish us off."
+Well, they said: "Now, in this way,
+we will wait until he comes,
+the day he comes back,
+on that very day,
+we will kill him.
+In this way they planned for the
+hunter.
+On that day the hunter before
+shouldering his gun,
+said to them
+- to Loved One and Hated One -
+(said to them: )
+ly dogs today
+I shall not take them with me,
+Know that
+no one should open
+their kennel for them."
+awa , ko ni wakki giddi muudum, Well, he shouldered his gun,
+wi: "“ladde naabo , mi ari," and said: "Bush, open your mouth,
+here I come."
+yahi, acci dawaadi muudum He went off, and left his dogs
+di to 6aawo, behind.
+kulle ladde de ngacci dum The wild animals let him alone
+haa naati to nder leriinde until he had entered the heart
+ladde to tan, of the bush (forest).
+a wia yo kaen fiuu ko It was as if someone had said
+dum pad no, that this was what they had been
+waiting for.
+moo6i, ndeeni dum , ndeeni They set off, and chased him,
+dum, ndeeni dum , chased him,chased him,
+ndeeni um , ha hingal, dana chased him, until the hunter
+o felliti pelet wonde ma , became absolutely sure that
+Si wadaani ma dyeenaani leggal if he did not climb up a tree,
+tan, kulle ladde de nangat dum.the animals would catch him.
+ni dyeeni to dou du66i. So he climbed a rhun palm.
+awa, kulle ladde de fiuu Then all the wild animals
+kauriti to lei gathered at the foot of the tree,
+duuki*do, kauriti don, & watched him, gathered there,
+Bani jammbe , took axes,
+pudi dum soppude, and began to chop it down.
+fowru soppi kala, wia yo: As Hyaena chopped, he sang:
+"nin, hambo jualo zin," "Zing, hambo jualo zing."
+coppa , coppa, coppa , and would chop and chop and chop,
+haa duuki> ki fudo naayaade , until the tree began to sway
+fudo yande, and was on the point of falling.
+fudo tan, dana o As soon as it began, the hunter
+* A slip for dubbi ki ?
+fo Vo En Ah A mnt nae a tn met
+dampa dum, kicked it.
+dampi dum tan, As soon as he kicked it,
+duuki ki muufsta, the tree became whole again.
+awa, no woniri to dou Well then, when he was up again
+duuki to ki, on the tree,
+ni. di yimana dawaadi di he sang for the dogs,
+wia yo: saying:
+"sibi jauru jauru, "sibi jauru jauru,
+sibi jauru jauru,. sibi jauru jauru,
+noddan am dawaadi, call the dogs for me,
+ai, ynooluru, come, Knawer,
+ai, ciwel." come, Striped."
+awa, noon tan di nin yima, Well, while he was singing,
+di nodda dawaadi di, and calling the dogs,
+| kulle ladde de di nin the animals were
+coppa leggal neal. cutting down the tree.
+coppi dum ha di wi yanat They cut it until it was about to fal
+kala, dampa dum, then he kicked it,
+leggal ngal muué6ta, (and) the tree became whole again.
+noon woni to dou, As he was up there,
+di yima: he would sing:
+"Sibi jauru jauru. "sibi jauru jauru,
+sibi jauru jauru,. sibi jauru jauru,
+noddan am dawaadi, call the dogs for me,
+ai, nooluru, come, Knawer,
+ai, ciwel," come, Striped."
+noon tan, noon tan, noon tan, And on and on and on.
+awa, dawaadi di to cuudi, Well, the dogs at home
+to cuurel muén to, nani dum in their kennel, heard him.
+reufe muudum 6e nanaani, His wives did not hear him,
+siko dawaadi di nani dum, but the dogs heard it,
+nani dana o di nin yima , heard the hunter singing,
+pudi Luuk-de , and began to howl,
+di ni tan mbofa, di mbofa,
+di mbofa tan, di mbofa,
+di mbofa, ha hingal
+dum haamni Nganyangel,
+wi Njidangel yo:
+and barked and barked,
+and barked and barked,
+and barked, until in the end
+it wore out Hated One,
+and she said to Loved One
+"He kon punntinén dawaadi di, "Hey, let us let out the dogs,
+ho a nanaani no mbadta nden don't you hear what they are doing
+to cuurel to, in the kennel.
+min noon, mido sikku tan As for me, I think
+ko huunde wadde to ladde de." something has happened in the forest.
+Njidangel wia dum: Loved One would say to her,
+"eeyi, udditoy dum tan, "Yes, you go to open it,
+and you will see (what happens to you
+n't
+was/it he who told you
+(=Didn't he tell you..)
+not to open it.
+a yiiat.
+wona mbo wi no yo no
+woti no €n nguddit dum,
+wona an wonde ma , as for you (?)
+a nanata haala," you do not listen to his words."
+She said to her: "Just open it,
+(and you'll see what will happen)
+as for me, I will not open it."
+wi dum: “uddit dumen tan.
+min de, mi udditaa,"
+awa, ko ni, ngoni ton, Well, that's the way it was.
+dawaadi di tan guila, The dogs were howling,
+di ngoni don di mbofa tan, they were there barking,
+di nuila, di mbofa, howling and barking,
+di nuila, di mbofa, howling and barking,
+ha hingal Nganyangel until in the end Hated One
+waawaani dum munny de. could not stand it any longer,
+immi, uddit dawaadi di and got up and let out the dogs.
+udditi dawaadi di tan, As*soon*as she let out the dogs,
+diya ngabbi to ladde, they headed for the forest,
+njahi kaen fou, a wia yo
+ho ko an wi no dumen yo
+"ndeewe do,"
+mbadi lappol,
+cori he dou de kulle iladde,
+mbari dumen , mbari dumen ,
+mbari dumen , mbari dumen,
+tuma kulle ladde nganndude
+ko wona ,
+tai kaen fou maayi.
+ni, dana o jippi,
+ittani dumen 6ellere
+6Burnde faynde nde ,
+okki dumen,
+dawaadi di dyakki ha kaari,
+dana ronndi giddi muudum,
+hooti,
+dawaadi ngabbi , yotti.
+reuse muudum njaarni dum,
+nooti, on tuma joodi,
+wi dumen yo:
+"hombo hen udditi cuurel
+dawaadi di,"
+tan Njidangel fudiri,
+"wona mi haalan no mbo,
+mi wi no mbo,
+wota no mbo uddit cuurel ngel,
+ko kany udditi dum,
+They all went, as if
+you had told them
+"Follow this way."
+They made a path,
+and descended on the wild animals
+killed them, killed them,
+killed them, killed them.
+Before the animals knew
+what was happening,
+they were all dead.
+Thus, the hunter came down,
+took out the best fat for them,
+and gave it to them.
+The dogs ate until they were full.
+The hunter took up his gun,
+and went home.
+The dogs followed, and he reached
+home.
+His wives greeted him,
+he answered, then sat down,
+and asked them:
+‘Who opened the dogs' kennel ?"
+Then Loved One began,
+"Tt was not me who told her,
+I said to her
+don't open the kennel,
+and it was she who opened it.
+Ganyangel tiggi udditi cuurel Hated One indeed opened the kennel."
+ngel."
+ni, dana o wi yo: So, the hunter said:
+"he | anndu noon, "Hey, you should know,
+min mi anndaa no I did not know,
+hombo woni gido am, who was my friend,
+he hombo woni ganyo am, and who was my enemy.
+jo noon mido andi. " Now I know."
+wi Ganyangel/yo: He said to Hated One
+"hodum hen paalee da, "What do you want
+mi wadana ma ? me to do for you ?
+ko Burtama weltinde he -what is most pleasing to you
+o aduna, " in the world."
+wi dum yo: "si a He said to her: "If it had happened
+udditaano di dawaadi han, that you had not let out the dogs,
+mi artataano to cuudi, I would never have returned home,
+sabu kulle ladde de, because the wild animals
+tai di nin kam padi , were waiting for me.
+dyengini kam to dou leggal, They made me climb up 2 tree,
+pari kam war de," and were ready to kill me."
+wi dum yo: “haal ko He said to her: "Tell
+paalee da kala, what you want,
+dum mbadana ma mi." and I will do it for you."
+Nganyangel wi yo: Hated One said:
+"mi faala pemmba Njidangel, ny want /to shave Loved One-
+pemmba dum haa hoore nde laa6a.shave her until her head is clean,
+ceppa dum, chop it,
+mbada hen gile he lamdam, put pepper and salt on it,
+kirsa dum, mbada hoore nde cut her throat, put her head
+to dammugal suudu am do at the door of my house here
+naattu mi han, mi rogga,
+punntu mi han, mi rogea.
+ko dum tan weltinde
+sernde am de ‘
+hakke o ko tampini kam ko,"
+awa , ko ni.
+dana o femmbi Njidangel
+ha hoore nde laaéi,
+S€ppi dum,
+wadi hen gile he lamdam,
+hirsi dum,
+wadi hoore mun de to
+dammugal suudu do.
+Ganyangel naatata han,
+rogea, rogea,
+funntata han, rogga.
+awa ko ni
+taalol footi,
+taalol dimaale,
+di na yaha,
+dina arta,
+(July 1975. San Francisco)
+so that when I enter, I may strike it
+whenever I leave, I may strike it.
+It is only that which will please
+my heart,
+because it was her who troubled me."
+Well, that was the way it was.
+The hunter shaved the head of Loved C
+until the head was clean,
+chopped it,
+put pepper and salt on it,
+cut her throat (cut off her head)
+and put her head
+at the door of the house.
+Whenever Hated One went in,
+she would strike it and strike it,
+Whenever she came out, she would
+strike it.
+Well, there it is.
+That's the end of the tale.
+A tale of lies,
+There it is going away,
+there it is coming back.
+The theme of a hunter treed by wild animals, and saved by his dogs is
+widespread. e.g. Ruth Finnegan: Limba Stories and Story-Telling, 1967,
+pp. 143-146, Elsie Clews Parsons: Folk-Lore from the Cape Verde Islands,
+Part 1, 1923, pp. 121-131.
+1947 (2), 141-153 (Wolof).
+Birago Diop :
+Les Contes d'Amadou Koumba ,
+
+## 0008 | (5) LIP “TATTOOING
+ngonoodo Suri ko alaa
+no don,
+ngel cukayel won no,
+tai di nin,
+tai memtaa cokkagol.
+awa , fulanee6e muudum fou
+mbia yo on nyan ko
+cokkagol,
+kauriti, lawo o ari.
+ni, kaen fiuu cokki.
+ngel cukayel kany wia yo
+o memta cokkagol,
+wulli, wulli, wulli,
+yahi to nder ladde,
+di tan walla, di wulla,
+di tan wulla, di wulla,
+ni jinnere ari,
+wonti maamayel,
+wia yo: "he inna ,
+wi dum: "Maama , min ko
+mbulla mi ko,
+hai gooto waawata kam
+dum ittande mettere nde,
+hai gooto waawata kam
+dum ittande -
+There was once a child,
+it happened,
+that her taboo was tattooing.
+Well, all her age mates
+said that on that day would be
+tattooing.
+They came together, the tattooer came
+So they were all tattooed.
+This child was told
+she should not be tattooed,
+she cried, and cried, and cried,
+and went off into the bush (forest)
+she was crying, and crying,
+she was crying, and crying.
+Then a spirit came,
+and changed into a little old woman,
+and said : "Child (lit. mother),
+what are you crying about ?"
+She replied: “Granny, what I
+am crying about,
+there is no one who can
+take the sadness from me.
+there is no one who can
+remove it from me."
+maamayel wi dum , The old woman told her,
+"ko boni kala haalete," "It is a bad thing to say."
+wi dum: “haalan am She said: "Tell me
+ho hodum,.. wadi," what has caused it."
+ni, haalani dum , wi dum: So, she told her, and said:
+"min de , fulanee6be am "As for me, all my age mates
+fiu di nin cokkoyi. have gone for tattooing,
+min mi memta cokkagol." as for me my taboo is tattooing."
+maamayel wi: "Hye, dum tan ?" The old woman said: "Hey, is that al-
+wi dum: "Ha," She replied: "Yes."
+wi dum : "awa, mi sokka ma, She said: "All right, I will tattoo
+siko ha nde nyalaande artu, you, but until this day comes back,
+wota na a les, you must not tell (anyone).
+si a le6i tan, ko maay de $" If you tell, it means death !"
+awa , ngel cukayel wi dum: Well, that child said
+"awa," "All right."
+ni, maamayel ngel sokki dum, So, the old woman tattooed her,
+sokki cum, haa tonndu ndu tattooed her, until her lip(s)
+Bauli not, not, not , not , not, were very, very, very black,
+Gani nyidye de, setti dumen took her teeth, polished (sharpened)
+haa njal6i. them until they shone,
+muri dum, muri dum, muri dum, she sucked her, sucked her, sucked he
+wukkiti dum , spat her out again,
+ngeéla cukayel ndeyel, that little girl
+awia yo. ho wona no became
+ko weidi weseet, very beautiful.
+awa ni, maama wi dum yo: Well then, the old woman told her:
+"“wota na yeejit koe mbia mi "Don't forget what I told you,
+ko de, si a yahi, when you go,
+ha nde nyalaande arta,
+wota naa lebdu,
+hai he gooto,"
+ngel wi dum: "awa,"
+hooti, yahi to muen,
+ni, inna mun lamdi dum,
+dankaake,
+fulanee6e mun lamdi dum
+han (?) dankotaako,
+kala lesfando dum,
+dankotaako ,
+ni woni don, woni don,
+ha hingal, inna muudum
+hoori anndude ko wadi,
+o wia yo : "he min de,
+kaari am, mi andaa hoto hen
+nangi dum,
+Zila on nyan fulaneese
+muudum cokkoyi,
+ha jo lefaani,"
+Ni,
+yahi to sontin kam
+yahi o wia o sontin yo:
+"fasbijanngo, kaari am di
+nin yaha loota, kany he
+fulanee6fe muudun,
+. oy
+njabi tan, Bans gude muen
+fe |
+kala mbo yimani ma,
+until this day comes round,
+do not speak of it,
+even to a single person."
+She said to her: "All right."
+She went home, and went to their
+place.
+So, her mother asked her,
+she did not answer.
+Her companions asked her,
+she did not answer.
+Whoever spoke to her,
+she would not answer.
+So she stayed there (for a long time)
+until in the end, her mother
+was troubled to know what to do.
+She said: "As for me,
+so and so, I do not know what
+has happened to her (caught her ).
+Since the day her companions
+went for tattooing
+until now, she has not spoken."
+So, she went to the hawk,
+she went and said to the hawk:
+"The day after tomorrow, so and so
+will go to wash, along with
+her companions.
+When they have gone, take their
+clothes,
+unless each sings for you,
+wota na a tottu dumen, ho
+mi anndu hodum nangi
+kaari am,"
+awa , ko ni.
+noddi kompin muudum ,
+fulaneeste muudum 6e fou,
+wi dumen yo:
+"fabbijanngo on njahat
+lootoyi,"
+on tawat ton sontin o,
+sontin °, o Banat gude
+muudum,
+awa ko ni peeuji.
+njahi.on nyan ,
+ngari caani dum,
+wi dum "njehen lootoy en,"
+Bani gude muudum
+njahi to weendu,
+looti gude muen
+haa laa6éi.
+awa njolli to nder weendu
+to, di nin looto,
+tan sontin o jippi tan,
+wilti gude muen de,
+yahi joodoyi to dou leggal.
+ni, ngiwi to weendu to,
+njahi to sontin to,
+mbia yo:
+don't give them back to them.
+I will know what has caught
+so and so."
+Well, that's the way it was.
+She called her age group,
+all her age-mates,
+and told them:
+"Fhe day after tomorrow, you will go
+to do the washing."
+They would find the hawk there.
+The hawk would take their clothes.
+Well in this way they planned.
+They went away. On that day
+they came to take her
+they said to her "Let us go and do tk
+washing.
+They took their clothes,
+and went to the pool,
+and washed their clothes
+until they were clean,
+and spread them to dry.
+Well they went into the pool
+to bathe.
+Then the hawk came down,
+gathered up their clothes,
+and went and sat on top of a tree.
+So, when they came out of the pool,
+they went to the hawk,
+and said (sang):
+"sontin, sabbo di nna,
+e Kumba sontin,
+sabbo di nna,
+- laar gele am de na."
+awa,
+/ cukayel ndeyel ngari kala
+yima noon,
+Si yimi han, nyeenya,
+sontiy o okka dum
+gude muudum,
+ni mbadi , gooto gooto,
+gooto gooto, gooto gootco,
+ha heddi cukayel ndeyengel
+tan, ari, wi yo:
+(hums the tune)
+"he yiuu, he kor jam,
+ho minen min baawataa
+dum fiu fadde ,
+minen mi yahi de !
+min mbaawataa dum fad de,
+ho an a alaa hunuko,"
+awa , sontin o sali dum
+okkude gude muudunm,
+titi wi yo:
+"sontin, sabbo di nna,
+e Kumba sontin,
+sabbo di ona,
+he, he, he,
+laar gele am de na."
+ha joo, o nyeenyaani.
+sontin o sali dum
+okkude gude muudum de.
+
+## 0009 | 1. The song is a mixture of Mandinka and Fula.
+for a hawk. di nna is Mandinka,
+"hawk, give me my clothes,
+eh, Kumba sonting,
+give me my clothes,
+he, he, he, look,
+here are my teeth."
+Each child that came
+would sing thus,
+and when she had sung, she would smil
+The hawk would give her back
+her clothes.
+They did this, one by one,
+one by one, one by one,
+until there remained only the girl,
+she came and said:
+(hums the tune).
+(Her friends said:) "Hey, what is thi
+we cannot
+wait for that.
+we are going !
+We can't wait for that,
+come, let's go,
+Haven't you got a mouth ?"
+Well, the hawk refused
+to give her back her clothes.
+Again, she sang:
+"Hawk, give me my clothes,
+eh, Kumba sonting,
+give me my clothes,
+he, he, he,
+look, here are my teeth."
+But still she did not smile.
+The hawk refused
+to give her the clothes.
+Kumba sonting is the Mandinka name
+laar is Fula..
+fulaneefe muudum wia yo:
+"hye, uu, min mi andaa
+hodum hen nanngi ma, an,
+kon (nyirten?), njehen),
+kooten,"
+awa, ko ni,
+hingal hori anndude no wadi.
+wi yo:
+"sontin, sabbo di nna,
+e, Kumba sontin,
+sabbo di nna,
+e, he, he,
+laar gele am de na,"
+nyeenyi , nyeenyi tan,
+Se fou mbia yo:
+" hiin, kori goram !
+kon laare dakkudi no wa'i,
+kon laare nyiidye,
+yo njakka , njakka,
+ko han no dum lebde," (?)
+Awa, ko ni, kooti di
+nin tan leban he.
+"o lawo noon, o lawo
+funnti en,
+he goram, laare nyiidye de
+ko mbeidi.
+laare dakkude ko 6Bsuli."
+awa, ni. kooti.
+cukayel deyengel sani
+gude muudum ,
+hootito to muen,
+Her companions said:
+"Hey, we do nct know
+what has caught you, you
+(obscure phrase) (let us gather up
+our things and go ?)
+let us go home."
+Then she was troubled to know what
+to do, and sang:
+"Hawk, give me my clothes,
+eh, Kumba sonting,
+give me my clothes,
+e, he, he,
+look, here are my teeth."
+She smiled, and as soon as she smiled
+they all exclaimed:
+"Hey , (exclamation of astonishment)
+look at how her gums are,
+look at her teeth,
+how fine they are,
+that is why she would not speak."
+Well, they went home
+talking about it.
+"The tattooer
+played with us (deceived us),
+Hey, look how fine her teeth are,
+Look how black her gums are !"
+So, in this way, they went home.
+The little girl took
+her clothes,
+and went back home.
+yottii tan, wia yo:
+“inna, noddu kompin,
+inna, noddu kompin,
+géle hooti laakira,"
+awa. inna muudum noddi
+kompin muudum,
+awa,
+fulaneefe muudum
+6e fiu kauriti,
+wi yo:
+"inna, okku gauri,
+inna, okku gauri,
+gele booti laakira,"
+inna muudum okki gauri,
+okki dumén,
+wi yo:
+"inna, okku ndefa,
+inna, okku ndefa,
+gele hooti laakira,"
+inna okki dumen defi.
+on tuma o wia yo:
+"inna okku nyaama,
+inna okku nyaama,
+gele hooti laakira,"”
+inna mum okki dumen, nyaami.
+ontuma o wi yo:
+"Majantambo, mi hooti,
+Majantambo, mi hooti,
+geile hooti laakira,
+Fanta Fedya, mi hooti,
+Fanta Fedya, mi hooti,
+gele hooti laakira,"
+as soon as she reached,
+"Mother call the (age) group
+Mother call the group,
+the smile is going to eternity."
+Well, her mother called
+her group.
+Well, her companions
+all came together.
+She sang:
+"Mother, give millet,
+Mother, qive millet,
+the smile is going to eternity."
+Her mother gave the millet,
+and gave it to them.
+(The girl) sang:
+"Mother, give for cooking
+Mother, give for cooking,
+the smile is going to eternity."
+The mother gave (it) to them ,
+cooked.
+Then (the girl) sang:
+"Mother, give to eat,
+Mother, give to eat,
+the smile is going to eternity."
+Her mother gave them , they ate.
+Then (the girl) sang:
+"Majantambo, I am going home,
+Majantambo, I am going home,
+the smile is going to eternity,
+Fanta Feja, I am going home,
+Fanta Feja, I am going home,
+the smile is going to eternity."
+she sang:
+they
+Heewa Jawet mi hooti.
+Heewa Jawe, mi hooti,
+(repeated)
+gele hooti laakira,"
+ko ni noddiri dumén gooto
+gooto, gooto gooto,
+kaen inde muen tindiniri ma,
+fiu wi dumen yo (mbo ?)
+hooti laakira,
+awa , noon, waali,
+maayi,
+maayi ko, ubba,
+bantanel besel fudi don,
+kala njautata do,
+wia yo: "hey | kala
+bantanel ko weidi,
+a wiat kaari,”
+ni taalol footi,
+footi fotondoroc,
+(Jyly 1975, San Francisco)
+"Heewa Jawe, I am going home,
+Heewa Jawe, I am going home,
+(repeated)
+the smile is going to eternity.
+wv
+In this way she called them one
+by one, one by one,
+by their nicknames,
+told them all she
+was returning to eternity.
+Well, she lay down,
+in this way,
+and died.
+When she died, she was buried.
+Where she was buried,
+a beautiful little cotton tree sprang
+up there. Whoever passed there
+would say: “Heh, the
+little cotton tree is beautiful,
+like so and so."
+The tale is finished.
+That's the complete thing.
+1 Heewa Jawe - a nickname - meaning Full of Bangles,
+A version
+of this tale, written in English, ''Kewel and the Eagle,'' was
+published in the Gambian magazine Ndaanan, Vol.4, Nos. 1 & 2, March/September
+1974, 18-19
+See also the tale
+, written by Tambah Baldeh (= Mary Umah Baldeh).
+"Chicken-Hawk", pp. 94-95 in Jamaican Song and Story :
+Annancy Stories, Digging Sings, Ring Tunes and Dancing Tunes, collected
+and edited by Walter Jekyll, 1907.
+(Republished 1966).
+
+## 0010 | (6) THE HIPPOPOTAMUS, THE BIRD, AND THE WIFE WHO WENT ON A VISIT.
+ngonoodo 6buri ko alaa
+no don,
+on débbo won no
+wairi to muen,
+dubbi jowi hoddoyaake,
+wi lamdi gorko muudum kala,
+on salo, a wia yo
+o yahaani.
+awa ni, nyande wotere
+debbo leeuti, yahi,
+tai maayo di hakkunde muen,
+hakkunde to maraato hoto,
+inna muudum won to,
+maayo ngo noon tai di
+nin waami.
+ari haa do maayo do.
+wia yo: "He , Alla,
+Alla jom on,
+hono mi njautira mi do han ?
+awa ni, ngabbu funnti
+to maayo to,
+wi dum yo: "si a haaloyta
+han ni,
+vit
+mi lummbina ma de
+There was once a wife who was a
+long time away from her (natal) home,
+for five years she did not go on a
+visit.
+Each time she asked her husband,
+he would refuse, and said
+she should not go.
+Well, one day
+the wife slipped away, and went off.
+It happened that there was a river
+between them,
+between where she was married,
+and where her mother was.
+The river happened to be
+in flood.
+She came to the river there,
+and said: "Oh, God,
+Lord God,
+how am I going to cross ?'"
+Well, a hippopotamus came out
+of the river,
+and said to her: "If you do not tell
+anyone,
+I will take you across."
+a She told him:
+"awa , "Tl agree."
+wi dum:
+ngabbu lummbini dum The hippopotamus took her across
+wi (sonndu)- but said (a bird)
+sonndu yadu he muudum, a bird should go with her,
+si mbo haali tan, if she told anyone,
+ngarta kaalana kam, it should let me know on the way back
+Well , that's the way it was.
+debbo he sonndu njadi, The woman and the bird went together
+yotti to muen, and reached their place.
+inna muudum lamdi dum, Her mother asked her,
+"he kaari am, "So and so,
+hono hen an lumbir da how did you cross
+ngo maayo, " that river ?"
+Alla wadi." "Through God."
+wi dum yo: "ko She replied:
+ba muudum lamdi dum, Her father asked her,
+wi dum:" he, kaari am, saying, "Hey, so and so,
+hono lumbir da ngo maayo ?"
+wi dum yo: "ko Alla wadi,"
+kala lamdi dum,
+saare nde fou lamdi dum ,
+wi dum: "ko Alla wadi,"
+ni, hoddi to mueén
+ha Gooyi.
+j&mma gooto waaldi he
+teeri muudum , gorko, mbaali,
+on wi dum yo:
+"hombo an lumbir da ngo maayo,
+wi dum, yo "he , min noon,
+mi footaani dum haalde de,
+how did you cross that river ?"
+She
+Well,
+replied: "Through God."
+that's the way it was.
+Everyone who asked her,
+the
+she
+So,
+for
+One
+her
+and
+whole town asked her,
+replied: "Through God."
+she stayed at home
+a long time.
+night she spent the night with
+lover, they slept together,
+he asked her:
+"Who ferried you over that river ?"
+She
+replied: "As for me,
+I ought not to say,
+Siko min ko ngabbu
+lumbini kam,
+wi yo: wota haalan hai gooto."
+Siko no wi ni tan,
+tai sonndu ndu nani dum,
+to dou kollo suudu to,
+jogei , fiji baweeje muudum ,
+fudi yim de, wia-yo:
+“inna muudum lamdi dum
+wi dum,'ko Alla wadi,'
+wi dum,"ba muudum lamdi
+dum,
+'ko Alla wadi, ' "
+wi dum,
+wi dum ,"gorgol mun lamdi
+dum, wi dum
+'ko Alla wadi,'"
+wi dum ,"saare nde fou
+lamdi dum,
+wi yo 'ko Alla wadi,!
+jo noon, teeri muudum
+lamdi dum,
+wi dum
+haalani dum ,
+ngabbu lumbini dum."
+ni
+ry
+debbo o wi yo:
+"Hey, Alla, jom an,
+Mido mi maayi."
+wi dum "yeh, hodum wadi ?"
+wi dum "ngaabu wi no,
+si mi haali tan,
+but it was a hippopotamus
+that took me across.
+and said 'Don't tell even one person.
+As soon as she had spoken,
+it happened that the bird heard her,
+up on the rafters of the house,
+he crowed(?), beat his wings,
+and began to sing:
+"Her mother asked her,
+she said: ‘Through God,'"
+He said: "Her father asked her
+she said:
+'Through God.'"'
+He said: "Her aunt asked her,
+she said:
+‘Through God.'"
+He said: "All the town
+asked her,
+she said: 'Through God.'
+now, her boyfriend
+asked her,
+she told him, and said
+the hippopotamus had taken her
+across.
+the woman exclaimed:
+So,
+"My God,
+I am about to die."
+(Her lover) said "What is the matter
+She told him "The hippopotamus said
+if I told anyone,
+mi maayat, si mi ruttitima."
+Oo wi yo: "si a maayi han,
+min kala mi maayat."
+wi dum: "Njehen,"
+reggini dun,
+wakki giddi muudum, njahi
+ha to gongal maayo,
+sonndu ndu di nin yima,
+njotti gongal maayo ngo tan,
+soondu ndu fudi yim de,
+wi yo:
+"inna mun lamdi dum ,
+wi yo ko Alla wadi,
+ba mun lamdi cum ,
+wi yo ko Alla wadi,
+koto mun lamdi dum,
+wi dum ko Alla wadi ,
+kau mun lamdi dum,
+wi dum ko Alla wadi,
+gorgol mun lamdi dum,
+wi dum ko Alla wadi,
+saare muti lamdi um ,
+wi dum ko Alla wadi,
+siko teeri muudum gorko
+lamdi dum, haalani dum,"
+ni ngabbu ngu funnti
+wi dum "he, min noon mi
+nanaani ko 1eé6 da de }
+ft
+I would die, when I return.
+He said: "If you die,
+I too will die."
+He said: "Let us go.”
+He had her follow (went ahead).
+He shouldered his gun, and they went
+off to the bank of the river.
+The bird was still singing.
+When they arrived at the bank of the
+river,
+the bird began to sing,
+saying:
+"Her mother asked her,
+she said "Through God."
+Her father asked her,
+she said:"Through God."
+Her elder brother asked her,
+she said: "Through God,"
+Her uncle asked her,
+she said: "Through God."
+Her aunt asked her,
+she said:''"Through God."'
+The whole village asked her,
+she said "Through God,"
+but now her boy friend
+asked her, and she told him."
+So, the hippopotamus came out
+as for me I
+and said: "Hey,
+did not hear what you were saying !"
+wi dum: "“Sattito seeda,"
+sonndu 6attiti, yimi titi,
+ngabbu wi dum ,
+it
+"ha joo mi nanaani de
+wi dum "ar jorto to 6aawo am,"
+sonndu jorti to 6baawo ngabbu,
+yimi titi.
+ngabbu wi dum: "He , mi
+andaa ko nanngi noppi am,
+mi nanaani de }
+wi dum , "ar, joodo
+ga to hinere am,
+njima ho mi jento to."
+sonndu ndu jorita to
+hinere ngabbu yimi,
+wi dum: "he, min noon,
+njaka mi sikku tan
+ko mi faad,"
+wi dum: "jortoto to toni am,"
+sonndu jorti to toni ngabbu ,
+yimi tan,
+ngabbu dyakki dum,
+furi dylie muen
+to nder maayo.
+"sonndu , mi wino ma yo:
+si debbo o haali han,
+kaalana kam,
+siko noon ko haala he gundo
+He said: "Come a little closer."
+The bird came nearer, and sang again.
+The hippopotamus said to him:
+tw
+"T can't hear even yet
+He said: ''Come down on to my back."
+The bird came down on to the hippo's
+back,
+and sang again.
+The hippopotamus said to him: "Hey, I
+do not know what has happened to my
+ears, I did not hear."
+He said: "Come, sit
+here on my nose,
+and sing so that I can hear."
+The bird came down on to
+the nose of the hippotamus, and sang.
+Hippo said "Hey, as for me,
+I think
+I have become deaf."
+He said: "Come down on to my lips,"
+The bird came down on to the hippo's
+lips. As soon as he sang,
+the hippopotamus chewed him up,
+and crushed (scattered ?) his bones
+in the river.
+He said:
+"Bird, I told you
+if the woman told (it),
+tell me,
+but what was told in secrecy,
+o fotaani dum haal de,
+wi dum: " 0 debbo
+lebbi tati, di nin
+joodi, haalaani,
+kala lamdi do dum wia yo:
+"ko Alla wadi,"
+wi dum: "ko haala he gundo
+footaani haalde to yai,"
+awa ni, lummbini debbo 0,
+on hootito muen,
+gorko o wakki giddi muudum,
+mbo ruttiti,
+talol dimaale,
+di na yaha,
+di na arta,
+(August 1975, San Francisco)
+should not be told (openly).
+He said: "That woman
+for three months, she
+stayed there, and did not tell.
+(To) everyone who asked her there,
+she would reply: "Through God."
+He said: "What was said in secrecy,
+should not be said openly."
+Well then, he took the woman over,
+and she went back home.
+The man shouldered his gun,
+and went back.
+A tale of lies.
+There it is going,
+There it is coming back.
+In a version recorded by Mary Umah Baldeh from Jewo Baldeh in Saare
+Mansajang, the song sung by the bird has Mandinka words, indicating that
+the prototype may have been of Mandinka origin.
+A version from America is given in Charles C. Jones: Negro Myths from
+the Georgia Coast, 1888 (Reorinted 1969), pp. 46-48. "Leely Gal, Buh
+Alligatur, an de Jay-Bud."
+Here the girl was going home, could not cross the river. The alligator
+takes her across on condition that she tells no one. A blue jay-bird saw
+what happened and repeated aloud that alligator had taken her across.
+The alligator claimed to be deaf, had the bird come and sit on his nose,
+and chewed him up.
+A version written in English was published in the Gambian magazine
+Ndaanan, Vol.4, Nos. 1 & 2, March/September 1974, 20-21 by Tamba Baldeh
+(= Mary Umah Baldeh). "The Friendly Hippo.!!
+In Mamby Sidibe: Contes populaires du Mali. I. (Paris: Presence Africaine, 1982)
+pp. 44-49 there is a similar Bambara story.
+Here a girl has her hair done by a python, and is not supposed to tell
+who did it. She refuses to tell her mother-in-law, her father, the village
+chief, the village people, in spite of attractive offers. But in the end
+she reveals it to her lover. A bird sent by the python had been watching
+her, and reported the matter, but the python seized the bird, and released
+the girl, for she had refused to tell in spite of pressure and yielded only
+to her true love.
+
+## 0011 | (7) THE GREEDY HUSBAND
+ngonoodo Buri ko
+alaa no don,
+on depbo tam no gorko konomoo,
+defi kala, nafana gorko
+muudum to ngeésa,
+si diinyi horde muudum
+kala, tai horde nde
+di nin laabi pos,
+ta nyammi ndi nyamaani.
+hye | defi kala noon tan,
+defi kala noon tan
+defi kala noon tan,
+tuma njotti to ngesa
+gorko muudum han,
+tai horde nde di
+laa6i pos,
+tawo fou nyaamata to laawol,
+kany noon hori anndude
+no wadi,
+he, yotti kala,
+diinyani gorko mun horde
+nde kala,
+on dyatto dum,
+leema dum , wia dum yo:
+"an hodum ngaddat kam
+There was once a woman who had a
+husband who was greedy.
+Each time she cooked, she used to
+take the food for her husband to the
+farm.
+By the time she would put down the
+calabash, it would happen that the
+calabash would be perfectly clean,
+though the food had not been eaten.
+Well, each time she cooked,
+each time she cooked,
+each time she cooked,
+when she reached the farm
+of her husband,
+it happened that the calabash
+was completely clean,
+everything had been eaten on the way
+She was puzzled about
+what to do.
+Hey, each time she reached (there),
+and put down the calabash for her
+husband,
+he would curse her,
+beat her, and would say:
+“Why do you bring me
+an empty calabash ?"
+wi dum yo:"si 4a wattini
+tan, mi warat ma,"
+awa. ko ni,
+debbo hingal yahi to mamaare ,
+wi dum: "he | mhaama ,
+min noon, mi andaa hodum hen
+wadi,
+siko nyande kala nyande ,
+; he
+si mi hafi, na6an-i/gorko am
+nyammi to ngesa am,
+tuma mi yotti han,
+tai nyammi di nyaama
+to hoore am,
+mi andaa hono hen dum wa'i,
+gorko am di kam faala
+warde leem mi."
+awa, ko ni,
+fy
+maama wi dum yo:
+"ho leggal di ni to laawol to ?"
+wi dum: "Ha,"
+awa , haalan-i dum no watta,
+debbo welti, hooti.
+yahi defi Burnde welde nde,
+defan-i gorko muudun,
+ko Surnde wejande defa,
+yahi, ari ha yotti to lei
+leggal do,
+yotti leggal ngal tan,
+fudi bodde,
+He said: “If you do it again,
+I will kill you."
+Well that is the way it was.
+This woman in the end went to an old
+"Hey, grandmother,
+woman, and said
+as for me, I do not know what
+happens.
+for every day,
+if I take, take the food for my husba
+to my farm,
+when I arrive,
+it turns out the food has been eaten
+(while carried ) on my head.
+I do not know how.
+My husband almost kills me
+with beating."
+So, this is the way it was.
+The old woman said to her:
+"Is there a tree on the road ?"
+She replied: "Yes."
+Well, she told her what to do.
+The woman was glad, went home,
+and went and cooked the sweetest
+food for her husband,
+what was tastiest (sweetest) she
+cooked, and went off, came until she
+reached below the tree there.
+As soon as she reached the tree,
+she began to crawl,
+di boda , di boda tan,
+fi boda, di boda tan,
+di boda,
+ha do wi no
+di nin funnta to lei
+leggal to tan,
+gorko iwi to dou leggal to,
+fakat , yani to lei.
+debbo yeedydyiti,
+o yi gorko di bodo to lei
+wi dumanina
+awa | debbo wi dum: “cam,
+ko an nyaami on nyan nyammi
+di fou,
+ni diinyi horde muudun ,
+hootito muen ,
+gorko o hersi,
+hersi ha lattiti waandu,
+ni footi fotondoroc,
+debbo hootiti muen,
+gorko hersi ,
+wonti waandu,
+(August 1975:
+(= Mary Umah Baldeh.)
+1 An exclamation of disgust.
+re
+San Francisco)
+and crawled, and crawled,
+and crawled, and crawled,
+and crawled,
+until when she was about to
+come out from under
+the tree,
+her husband came out from up in the
+tree,
+fakat, he fell to the ground.
+The woman looked back,
+and saw her husband crawling on the
+ground, like (sand?).
+Well, the woman said "Cham,"
+so it was you who ate all the food
+that day.
+Then she put down the calabash,
+and went back home.again.
+The husband was shamed,
+so shamed he turned into a monkey.
+That's the very end.
+The wife went home again.
+The husband was shamed,
+and turned into a monkey.
+A version written in English was published in the Gambian magazine
+Ndaanan, Vol.4, Nos. 1 & 2, March/September 1974, p.21, by Tamba Baldeh
+
+## 0012 | (8) THE CATTLE CARRIED AWAY BY THE WIND
+taal taale,
+ngonoodo Buri ko
+alaa no don,
+wood no gorko gooto
+fi tami na‘i keewdi ,
+gurelli he gurelli na'i.
+awa, nyande wootere,
+kennii molanteengi Alla ari,
+nabi na'i dum ,
+na6i dumen ,
+majjini na'i,
+na'i di on nyan,
+kaen yo gainaako muen yo
+njottitaaki to cuudi.
+gorko da66i o da6si.
+noddi o noddi ,
+hai nageel,
+hai allaadu,
+hai sollaaru yiiaani.
+awa , ni.
+kany he debbo muudum (he
+cukayel muudum) - gorel,
+denanel ngoni don,
+Booyi, Booyi, 6ooyi,
+gorko o maayi.
+cukayel ngel mauni,
+woni kambaane,
+
+## 0013 | 1. i.e.
+There was once a man
+who had many cattle,
+herds and herds of cattle.
+Well, one day
+a marvellous wind came,
+and carried off his cows,
+took them away,
+and made them lost.
+The cows that day
+and their herdsman
+did not come home.
+The man looked and looked
+called and called,
+not even a little cow,
+not even a horn,
+not even dust did he see.
+Well, that's the way it was.
+He and his wife (and
+his little child) -— little son
+- his little baby were there.
+After a very long time,
+the man died.
+the little child grew big,
+and became a youth.
+However much he looked and called...
+nyande wootere, wii inna
+muudum yo: "he, inna, ho
+ko wadi €nen ngaala na'i ?
+fulanee6fe am 5e fiu baaji
+(= babaaji) muen di
+é€nen hai allaadu en ngala,"
+inna muudum wii dum ,
+"Ha | ba am, " wii dum:
+"ba maada tami on na'i 6urdi
+heeudi ,
+na'i ngon di he saare nde fou,
+yo, siko kennii molanteengi
+Alla yolloyi na'i di,
+Ha, gili ontuma ha han,
+€n kefaani na'i."
+kambaane o, wii inna muudum
+no okku dum kuddu,
+Bani sasayel muudum ,
+Sani njoofa,
+yahi, kany he 6ani cawel
+muudum ,
+wi yo daSboyi na'i ba
+muudun,
+awa
+nii nangi laawol,
+saare nde yotti kala,
+tami na'i.
+One day he said to his mother
+"Mother, how is it
+we don't have any cows ?
+All my friend's fathers
+have cows,
+as for us we have not even one head
+(lit. horn)."
+His mother said to him:
+"Yes, my son," and continued:
+"Your father used to have a lot of
+cattle,
+more cows than the whole village.
+But a wonderful wind
+blew away the cattle.
+Yes, since that time until now,
+we have not had cattle."
+The youth told his mother
+to give him a spoon
+(and) he took his little bag,
+and took provisions,
+and went off, taking his little staff
+with the intention of going to look
+for his father's cattle.
+he took to the road.
+So, in this way,
+Each village he reached,
+yaha to banta,
+yima, lamdo ho 6e njiiaani
+na'i ba muudum,
+Se mbia yo: "he, ba am,
+hani, yautoto yeeso."
+ni, saare kala saare nde
+yahi, yaha to banta,
+yima, lamdo ho na'i ba
+muudum canaani don,
+Be mbia dum: "he, ba am,
+hani de ["
+minén njiiaani,
+yautoto yeeso,"
+awa ni,
+yahi, yahi ,
+haa nyande wootere
+yotti he saare ,
+yahi to banta, he yimi,
+yimi ha hempini,
+Ben pudi dum wii de yo,
+"he minen noon
+min njiaani,
+na'i canaani minen do,"
+kono tai di woodi
+maudo gorko gooto nayeejo
+hobor, hobor, hobor ,
+wi dum: "he, ba am,
+mido mi andaa siko na'i
+ba ma de,"
+he would go to the bantaba (meeting
+place)
+and sing, asking if they had not seen
+his father's cows.
+my son,
+They would say: "Hey,
+no, pass further on."
+Thus, every town he reached,
+he would go to the bantaba,
+and sing, and ask if his father's cow:
+had not passed by there.
+They would tell him: "Hey, my son,
+no indeed !
+we have not seen them.
+Pass further on."
+So that was the way it was.
+He went on and on
+until one day
+he reached a town
+and went to the bantaba, and sang
+until he had finished singing.
+They were beginning to tell hin,
+"As for us,
+we have not seen
+any cows- the cattle have not passed
+us here."
+But there happened to be
+aman, very, very old,
+who said to him: "Hey, my son,
+I do not know if they were your
+father's cows,"
+"Father."
+Wii dum: “kono woodi nati
+no .
+candi do, on hitan,
+Booyi, henndu molanteendu
+Alla wifi dumen, "'
+awa, wi dum: "yo,"
+sappini dum, wi dum:
+"ko nii henndu ndu naéir nodi
+na'i baaba ma,
+mi siutori dum ,
+ha mi maayi mi yeejitaa,"
+awa | ko ni.
+cukayel gorel neel,
+- nako kambaane o,
+abbil ladde,
+yabi, yahi, yahi, yahi,
+si yahi haa woddii han,
+dyeena to dou leggal,
+di yima tai na'i di
+Uule di wie - Surnge maunge
+nee, di wie Uule.
+inna mun halan-i dum,
+wi dum: "Uule di ton,
+Sia noddi Uule tan,
+si tai di wuuri,
+na'i di kettina ma,"
+awa ni, dyeena to leggal,
+yo: "Uule nangale kadi
+Uule maunge,
+nangale kadi,
+Uule gallaadi nomordi,
+nangale kadi,
+Uule, nangale kadi,”
+*See note p50,
+He added: "But it happened cattle
+passed here, one year,
+a long time ago, a gigantic wind
+blew them along.”
+Well, (the youth) said "I hear.”
+He pointed and said:
+"This is the way the wind was carryin
+your father's cattle.
+I still remember it,
+until I die I will not forget."
+So, then,
+the little boy,
+I mean, the youth,
+headed into the bush,
+and went on and on and on.
+When he had gone a considerable
+distance,
+he would climb up a tree,
+and sing. As for the cattle
+The leader of the herd was called Uuls
+- Uule
+that was what his mother had told him
+She said: 'Uule is there,
+if you call Uule,
+and she is living,
+the cattle will recognize you."
+So, he would climb a tree,
+and (sing): Uule, not like any other
+Big Uule,
+Not like any other,
+UVule with the twisted horns,
+Not like any other,
+UVule, not like any other."
+awa, ko ni
+laara, jento, hai huunde ,
+jippo, yaha yaha, yaha,
+yaha, ha wodda titi.
+dyeena leggal juutngal
+fuda titi yimde, wi'a:
+"Uule nangale kadi,
+Uule mange,
+nangale kadi,
+gallaadi nomordi,
+nangali kadi,
+endi solomaaji,
+nangale kadi,
+Uule nangale kadi,"
+awa , ko ni,
+ni wadi, ni wadi,
+ha nyande wootere
+dyeeni he leggal,
+yimi tan,
+nani nati di kuuna,
+fi kuuna , di kuuna,
+di kKuuna,
+yahi, tawoyi na'i di
+njibini,
+haa di keewi dula
+molanteedo Alla,
+yimi:
+"Uule nandale kadi,
+Uule mange naidale kadi.
+gallaadi nomordi,
+nandale kadi,
+endi solomaaje,
+nandale kadi,
+Uule nandaale kadi."
+Awa, na'i fiu neimmi,
+pudi huunde,
+So that was the way it was.
+He would look, listen, nothing.
+come down, go on and on and on,
+and on, for a long distance again.
+He would climb a tall tree,
+begin to sing again, and say,
+"Uule, unlike any other,
+Great Uule,
+unlike any other,
+With the twisted horns,
+Unlike any other,
+With the pointed teats,
+Not like any other,
+Uule not like any other.
+So, in this way,
+he continued,
+until one day
+he climbed up a tree,
+and as soon as he sang,
+he heard the cows lowing,
+and lowing, and lowing,
+and lowing.
+He went, and found the cows
+had given birth,
+until they filled a gigantic area.
+He sang:
+"Uule, not like any other,
+Great Uule, not like any other.
+With the twisted horns,
+Not like any other,
+With the pointed teats,
+Not like any other.
+Uule, not like any other."
+Well, all the cows rose up,
+and began to low.
+1, In the first two songs the narrator seemed to sing nangale.
+n the final song it was clearly nandale, which seems to be
+TAnrrant
+anndi belles. wondema
+fi ko nati/ba muudum,
+awa ,: ko ni.
+di yima,
+na'i di di nin ngabbo,
+di yima,
+na'i di di nin ngabbo,
+di kuuna, di nin ngabbo,
+ha haini to muen,
+inna muudum haini ndu
+sollaaru,
+yim6e be fiuu saare muen
+cikki yo ko konu artan-i.
+njaka tai ko na‘i di tan
+hakke ko keewi ko.
+ni, yotti to muen,
+tai nati di hakke ko keewi
+ko,
+kejotaako kene saare to,
+ladde nde fou, ledde de coppa,
+hakke wuro mun ngo ko mauni,
+awa .ko ni
+yotti, wii dum ,
+"inna, mi artiri he
+na'i ba am, de {"
+inna muén welti, haa...
+wi dum: "ha, ba,
+ko ni tiggi."
+He knew for certain
+that they were his father's cows.
+So that was the situation.
+He sang,
+and the cows followed,
+he sang,
+and the cows followed,
+they lowed, and followed,
+until they were in sight of home.
+His mother saw the dust in the
+distance.
+All the people in the town
+thought that an army had come for the
+but it was only the cows
+on account of their numbers.
+So, they reached home.
+It happened that the cows were so
+numerous,
+they could not fit into the cleared
+area round the village.
+All the bush had to be cut down
+on account of the size of the herd.
+Well. That was: the way
+he came back, and told her:
+"Mother I have come back with my
+father's cows."
+So that was it.
+Their mother was extremely glad.
+father),
+She said: "Yes, son. (lit.
+those are the very ones."
+ni, taalol footi,
+taalol dimaale,
+dina yaha,
+dina arta,
+Janngo bimbi , si a yahi
+to 6Buunndu, a yiat ton
+nyaadye ,
+kocca dumen,
+ni foti fotondoroc.
+Sept,
+(Washington D.C. 1975)
+The tile is finished,
+a tale of lies.
+There it is going away,
+There it is coming back.
+Tomorrow morning, if you go
+to the well, you will see there
+beads,
+pick them up.
+That's the very end.
+
+## 0014 | THE SON WHO WAS CHANGED INTO A GIRL
+ngonoodo Suri ko
+alaa no don,
+wood no debbo gooto,
+woni ko Booyi,
+heBaani biddo debbo,
+6i6be muudum 6e fou ko wor6e,
+jibini haa suudu heewi fou,
+tai ko wor6e.
+awa, hingal,
+nyande jibin no kodda muudun ,
+suddi cum , tai kodda o
+kala ko gorko.
+haddi dum saba
+wi yo o ko debbo won to,
+wontaa gorko,
+haddi dum saba.
+hai neddo yiaani cukayel ngel.
+ni, yim6e mbi yo:
+"he goram, hatta kon inna
+foti.
+kaari hesi 64ddo debbo,
+kaari he6i 64ddo debbo."
+awa.
+Siddo debbo
+ko ni,
+(dumanina,
+ennta, wonaa ennta kam,,)
+There was once a woman,
+for a long time,
+she did not have a daughter |
+all her children were male,
+she kept giving birth until the house
+was full,
+they all turned out male.
+Well, finally,
+the day she gave birth to her last
+child,
+she hid him, because the last child
+was also male,
+and dressed him in a skirt,
+as if he were a girl,
+and not a boy.
+She dressed him in a skirt.
+Not a single person saw the child.
+So, people said:
+"Hey, it is about time,
+so and so has a daughter,
+so and so has a daughter.
+The daughter (was weaned,
+weaned is not the word)
+femmba, wia ko Fatuma wiete,
+awa ni,
+Fatuma wona to cuudi.
+kotoose mun worse ndaddoya,
+walla inna muudum ndefu,
+walla dum dyoogoygol,
+walla dum pitturu, fou,
+he laudyuru kore.
+awa , di wood no
+he nden saare
+maamayel gootel,
+maamayel ngel ngandu da
+kala ko wonaa haaju muudum ,
+ko dum watta haaju muudun,
+Fatuma mauni , ha mauni ,
+weidi noon,
+laamdo yii dum
+wi yo: "he, mido dum
+wona:
+faala debbo am."
+ni, laamdo da6boyi
+Fatuma , suddi dum,
+siko nyande Fatuma yaha no
+to gorko muudum ,
+inna mun haddi dum
+sabaaji keeudi,
+saba he dou,
+saba he dou,
+was shaved (= named), and called
+Fatuma. Well, then,
+Fatuma would be at home,
+her elder brothers would go hunting,
+she would help her mother cooking,
+help her drawing water,
+help her sweeping, everything,
+and cleaning calabashes.
+Well, there was
+in that village
+a little old woman,
+the sort of little old woman you kno
+everything that was none of her
+business,
+she would make her business.
+(i.e. a busybody)
+Fatuma grew up, until she grew big,
+she was beautiful.
+The king saw her,
+and said "Hey, I
+want her for my wife."
+Thus, the king sent to seek for
+Fatuma, married her,
+but the day Fatuma was to go to
+her husband,
+her mother put on her
+many skirts,
+one skirt over the other,
+one over the other,
+saba he dou, saba,
+awa ko Fatuma yahi to
+suudu gorko mun,
+laamdo waali firtude
+sabaaje,
+waali firtude sabaaje,
+waali firtude sabaaje,
+hoto hen weeti
+tai firtidaani.
+awa ko ni.
+Fatuma woni debbo laamdo,
+kono nyande wootere,
+yahi to ladde,
+di wulla, di wulla,
+di wulla, di wulla,
+wulli, wulli, wulli,
+haa jinnere nani dum,
+yurmaa dum ,
+wonti maamayel,
+ari
+Me. inna an, an kam
+hodum mbullata ?"
+Fatuma wi dum yo:
+"min, ko mbulla mi ko,
+alaambo waawata kam dum
+ittande."
+jinne o wii dum yo:
+"he | inna, joote ko
+muusi-o-ko-muusi
+woodat ko itti dumen,"
+one over the other.
+Well, when Fatuma went to
+the house of her husband,
+the king spent the night loosening
+the skirts,
+spent the night loosening the skirts,
+spent the night loosening the skirts,
+and when morning came,
+they were not (all) loosened.
+Fatuma became the wife of the king,
+but one day,
+she went to the bush,
+and cried, and cried,
+and cried, and cried,
+cried, cried, cried,
+until a spirit heard her,
+and took pity on her,
+and changed into a little old woman.
+She came, and said to her:
+"Eh, mother, what are you
+Fatuma said to her,
+"What I am crying about,
+there is no one who can take it
+away from me."
+The spirit said to her:
+"Eh, mother, however painful
+the troubles,
+there must be a way to remove them."
+wi dum; "an kam halan am tan,
+ko hodum mbullata ?"
+Fatuma wii dum yo:
+"min, inna am ko
+njibina mi,
+wi yo min ko mi debbo.
+wadi kam debbo,
+min noon wonaami debbo,
+ko mi gorko,
+goojoo o noon,
+mido ko mi debbo laamdo,"
+awa, maamayel di wii
+yimbe yaade yo:
+min wonaami debbo
+min ko mi gorko,
+laamdo noon, Booyitaa,
+o laamdo wii o
+kany maraani gorko ,
+wi yo o tenen, si arti han,
+reu6e muudum 6e fiuu,
+njahat to banta ngamoyat.
+kala debbo ngam do noon,
+si ami han,
+a firtat saba maada ,
+Sabu maamayel wi dum yo
+min wonaa mi debbo,
+min ko mi gorko,
+joojoo o laamdo wi yo
+reuse mun 6e fou
+she said: "only tell me,
+what you are crying about ?
+Fatuma told her:
+"As for me, when my mother
+gave birth to me,
+she said that I am a woman,
+she made me a woman,
+but as for me, I am not a woman,
+I am a man.
+Now in this way,
+I am a wife of the king.
+Well, the little old woman has been
+going around telling people that
+I am not a woman
+but am a man.
+As for the king, in the near future,
+the king has said,
+he has not married a man.
+He said that when Monday comes round
+all his wives
+should go to the bantaba to dance.
+Each woman that dances there,
+as soon as she has danced,
+should loosen her skirt,
+because the little old woman told hi
+I am not a woman,
+(but) I am a man.
+Now the king has said
+all of his wives
+ngamoya to banta pirta
+sabaaje muen de,
+pur yim6e 6e fou njiiat
+wondema kany reuSe muudum 5e
+ko reu6fe,
+awa, ko ni,
+maamare wi dum yo :"Yeh }
+dum tan,"
+o wi yo: "ha,"
+wi dum "yerno cek.
+fittu gite maada,"
+wi dum yo min/waawi
+ma wad de debbo,
+si ko haalanta hai
+gooto de,"
+wi dum: "si a le6i tan,
+a maayat,."
+tt
+wi dum: "awa,
+awa, maamayel nangi dum
+muri dum, muri dum,
+muri um , muri dum,
+wukkiti dum,
+aduna o fiuu wojdi,
+nangi dum titi,
+muri dum, muri dun,
+muri dum, wukkiti dum,
+aduna o fiuu wonti baanaani,
+nangi dum , muri dum, muri
+muri dum , muri dum ,
+dum.
+wukkiti dum,
+should dance at the banta,
+and loosen their skirts,
+so that everyone shall see
+that his wives are
+are women.
+Well, that's the way it was.
+The old woman (spirit) said "Hye,
+She said "Yes."
+(The old woman) said "Be quiet.
+wipe your eyes."
+She said "I can
+make you into a woman.
+if you do not tell even
+a single person."
+She said: "If you tell,
+you will die."
+She replied: "Very well."
+Well, the little old woman took her,
+sucked her, sucked her,
+sucked her, sucked her,
+spat her out again,
+the whole world became red.
+She took her again,
+sucked her, sucked her,
+sucked her, spat her out again,
+the whole world turned green.
+sucked her,
+She took her, sucked her,
+sucked her, sucked her,
+spat her out again.
+awa ni, aduna o wonti
+no waa no,
+kono, tai aduna o wonti siifa
+kolo kala mbo nganndu da,
+awa , Bairo muri dum,
+wukkiti dum,
+Fatuma wonti debbo,
+6ani nyiidye mun de,
+setti dumen , setti dumen ,
+ha cee6iri no ko ngabbony
+maaro ni.
+sokki dum, sokki dum,
+ha dakkudi mun di Gauli not,
+not, not, not , not.
+Fatuma wonti debbo mbeido,
+debbo DESO, mbo nganndu da,
+si nyeenyi tan,
+mbia yo wonaa do ,
+mbia yo aduna o fiu nyeenyi.
+awa , wii dum yo: "hin,
+6an wukkalde nde* ~
+Ban nde wukkalde,
+nafava dum maamayel,
+ngokka dum dyakka,
+kono F00de a okkude dum
+--- wona wukkalde kai $
+wi dum: "San kalle to -
+~ San B5ottere ma,
+okku dum Sottere muudum de !
+* wukkalde
+Well, the world changed back
+to the way it was before.
+But, as the world became every kind
+of color you know of.
+After she sucked her (and)
+spat her out.
+Fatuma became a woman.
+She took her teeth,
+sharpened them, sharpened then,
+until they were pointed like grains
+of rice.
+She tattooed her, tattooed her,
+until her gums were very black.
+Fatuma became a beautiful woman,
+a beautiful woman, you know,
+if she smiles,
+there is nothing like it,
+it is as if the whole world smiled.
+The old woman) said to her: "Here
+take the testicles*,
+take these testicles,
+take them for the little old woman,
+and give them to her to eat.
+but (before) she gave them to her
+- it was not wukkalde,
+she said "Take the genitals -
+- take the testicles -
+She gave her the testicles.
+a term used for elephantiasis of the scrotum. The
+narrator then substitutes testicles, but reverts to wukkalde later.
+wii dum yo: "Ban, si a yahi She said: "Take (them), when you go
+ndefana dum maamayel, cook them for the little old woman,
+ngokka dum dyakka,"” and give them to her to eat."
+awa ko ni. Well,that's the way it was.
+Fatuma hooti, Bani, Fatuma went home, took them,
+defani, defi ha hempini, cooked them for her, until they were
+naBbi to maamayel,. ready, and took them to the little ol
+woman ,
+wi yo: "Hin, maama , and said: "Here, granny,
+anndu ne min han mido ma know that I have
+do defan no. cooked for you,
+mi anndaa ho a waawat dum I do not know if you can
+dyakkude, chew it,
+nyiidye maade naiwii." your teeth are old."
+naamayel jali, wii dum, The little old woman laughed, and
+said:
+"he inna am, ko nyiinde "Hey, mother, I have only
+wootere tami de, one tooth,
+mido sikku nde di tiide de ‘" put I think it is strong."
+maamayel welti ha.. The little old woman was very glad.
+Sani, nyammi ndi, She took the food,
+nyaami, nyaami hempini tan, ate it, and as soon as she had
+finished eating,
+maamayeél hebi wukkalde, the little old woman had wonderful
+wukkalde molanteende Alla, large testicles.
+he, maamayel hori anndude Hey, the little old woman was trouble
+no watta, about what to do.
+ni, Gani nebbam,
+moomi he wukkalde,
+noddi dawaadi,
+Nae .- - . ,
+ai, ai, ai, ai, ai,
+dyakke , dyakke , dyakke,
+ai, ai, ai, ai, ai, ai.
+ngare , dyakke , dyakke,"
+Ssiko dawaadi di ngara,
+metta wukkalde nde tan,
+njahat laawol muen,
+maamayel heddi don di
+daasoyade,
+hori funntude he suudu
+muudun ,
+hakke ko hersu no ko,
+ni, nyande tenen tamulde
+hokka.
+laamdo wi yo:
+yim6e fou no njaha to
+banta,
+reube muudum 6be ngamoya
+to banta.
+ni, saare nde fiuuv hauriti
+to banta,
+fairo kauriti,
+baudi piia.
+laamdo wia yo: "ngam."
+gooto gooto ngami ,
+gooto gooto ngami ,
+si ngam do kala,
+So she took oil, (butter)
+rubbed it on the testicles,
+called the dogs,
+"Come,come, come, come, come,
+eat, eat, eat.
+Come, come, come, come, come, come,
+come, eat, eat."
+But the dogs would come
+and only lick the testicles,
+and went on their way.
+The little old woman remained
+dragging herself around.
+She was not able to leave her
+house,
+because of the shame.
+So, on Monday, the drum was
+beaten, (to call people together),
+and the King said
+all the people should go to
+the bantaba (meeting place),
+his wives should go to dance
+at the bantaba.
+So, the whole village gathered
+at the bantaba.
+When they gathered,
+the drums were beaten,
+the king said "Dance."
+One by one they danced,
+one by one they danced.
+When each one had danced,
+si ama , ha firta saba
+muudum,
+yo : "he, o ko debbo,"
+ni, ha reu6fe laamdo be
+fiu ngami , kempini.
+heddi Fatumata,
+ni Fatuma joli,
+ami , ami , ami , ami , ami,
+ha do wi no tuggoto do
+tan,
+firti saba muudum,
+firti saba muudum tan,
+yimée fiu njii, wi yo:
+"hn, njaka o ko debbo,
+njaka maamayel rimat no.
+awa | ko ni.
+maamayel hersi
+ha wonti waandu,
+dogi to ladde.
+ni, Fatuma hooti to muen,
+taalol dimaale,
+di na yaha,
+di na arta,
+ni foti fotondoroc.
+Sept,
+(Washington, D.C. 1975)
+she was to dance until she loosened
+her skirt,
+They would say) :"Yes, that is a wome
+In this way, the king's wives ~
+all danced until they had finished,
+There remained Fatumata.
+So Fatuma went into the circle,
+danced & danced & danced & danced,
+till she was about to leave the
+circle there,
+(then) she loosened her skirt,
+As soon as she loosened her skirt,
+everyone saw,
+"Hn, that is really a woman,
+the little old woman lied."
+So that is the way it was.
+The old woman was so ashamed
+that she turned into a monkey,
+and fled to the bush,
+and Fatuma went home.
+A tale of lies,
+There it is going,
+There it is coming back.
+That's the very end.
+
+## 0015 | PENDA WHO COULD NOT BE SHAMED.
+ngonoodo 6uri ko
+alaa no don,
+deébbo gooto wii no
+jibin no cukayel de'el,
+wi yo o ko Penda Semtataa
+wiete,.
+Penda fan ni mido wuuri,
+hersataa muk ,
+he aduna muudum,
+awa ko ni,
+Penda mauni ,
+laamdo mari dum,
+ko woni debbo laamdo,
+awa , yahi, tai Penda
+noon ko debbo bESO,
+siko nauliraa6e muudum
+wia yo: "hn, Penda Semtataa,
+min cemtinat cum,
+Si Alla ja6i,
+min cemtinat dum,
+mi andaa hombo hen neddo
+njiita mbo semtataa,"
+awa, ko nl,
+laamdo he hoore muudum
+wi yo kany laarat ho Penda
+tiggi tiggi semtintaake,
+There was once a woman
+who gave birth to a daughter
+and said she would call her Penda
+Who Would Not Be Shamed.
+Penda, as long as I am alive,
+would not be shamed at all
+in the world.
+Well that was the situation.
+Penda grew up.
+The king married her.
+.She became the wife of the king.
+she went.
+Well, It happened that Penda
+was a beautiful woman,
+but her co-wives said.
+"Hn, Penda Who Will Not Be Shamed,
+we will shame her,
+If God wills,
+we will shame her,
+we have never seen anyone
+who will not be shamed."
+So then
+the king himself said
+he would see whether Penda
+really could not be shamed.
+ni, okki reuse muudum be fou
+paraale to ndiyam,
+(wi Penda Semtataa)
+okki Penda Semtataa ferlo,.
+wi dum: "wad do faro maada,"
+awa ‘
+Penda yahi to dou ferlo,
+joodi, laari, laari, ha Booyi,
+wia: "Hn, inna am,"
+noddi Buubel, wi yo:
+"Buubel, yah mbia inna am
+kany wi no kam yo
+mi semtataa,
+wi dum: 'joo noon o laamdo
+okki kam faro to ferlo,
+hono hen min mbada mi? "
+Buubeél yahi to inna,
+inna muudum halan-i dun,
+inna muudum wii Buubel:
+"yah, mbia Penda,
+Sana ngabbony maaro didony ,
+nafat to ferlo,
+immina haaire,
+wada ton ngabbony maaro kony,
+hoota, joodo to suudu mun,"
+awa. ko ni,
+ry
+Buubel arti, haalan-i Penda,
+Penda 6ani ngabbony maaro,
+Thus, he gave all his wives
+rice fields (in the swamps)
+(he told Penda)
+he gave Penda Who Could Not Be Shamec
+a hill,
+"Make your rice field here
+and said
+Well, Penda went up the hill,
+sat down, and looked around for a
+long time,
+and said: "Oh, mother."
+She called Little Fly, and said:
+"Little Fly, go and tell my mother
+she told me I will
+not be shamed.
+tell her: "Now
+the king gave me a rice field on a
+hill, what am I to do ?"
+Little Fly went to her mother,
+her mother told him,
+her mother told Little Fly,
+"Go and tell Penda,
+she is to take two grains of rice,
+take them to the hill,
+lift up a stone,
+and put the grains of rice there,
+go back home, and remain in the house
+So that was it.
+Little Fly came back, and told Penda.
+Penda took the grains of rice,
+yahi to ferlo,
+immini haaire,
+waalini maaro , hooti,
+bifabite muudun
+tawi ferlo ngo di ama maaro,
+faro maaro , di weidi,
+juude maaro de,
+hakke ko mbeidu no ko
+nauliraabfbe muudum 6e wii:
+"Hey | njaka {"
+awa. ko ni.
+maaro woni ha sooyi.
+maaro ari benndude ,
+reube laamdo,
+nauliraabe Penda fe fiu,
+tai di nin tami cukalony
+ndookowony (dumanin) maaro ko.
+Penda tan won no alaa
+cukayel ndookoyel maaro ko,
+awa. ko ni.
+noddi Buubel, wi dum
+“Buubel, yah mbia inna
+maaro am ko 6enndi ,
+mi alaa cukayel ndookongel
+dum de ! "
+wi dum: "ha,"
+Buubel yahi to inna muudum,
+haalan-i dum,
+mbo neéli Buubel, wia Buubel
+went to the hill,
+lifted up a stone,
+laid down the rice, and went home.
+In the morning
+it was found the hill was dancing wit
+rice, a rice field, it was beautiful,
+handfuls of rice.
+Because of its beauty
+her co-wives exclaimed
+"Hey, it's wonderful."
+So that was the way it was.
+The rice grew for a long time,
+and was on the point of ripening.
+The king's wives,
+all of Penda's co-wives,
+happened to have children
+to guard the rice.
+Penda was the only one without
+a little child to guard the rice.
+So that was the situation.
+She called Little Fly, and told him:
+"Little Fly , go and tell mother
+my rice is ripe,
+but) I have no child to guard
+He said "Is that so ?"
+She said "Yes."
+Little Fly went to her mother
+and told her.
+The mother) sent Little Fly, and said
+“yah mbia Penda,
+no yaha_ to ladde ,
+6ana lekkony dukume
+- sokko lekkony dukume didony-
+potkony met.
+na6a, waalin to faro mun
+maaro to,"
+Penda yahi to ladde
+(lesi calngel dukume, nako)
+soppi calngel dukume ,
+lesi ton,
+lekkony didony potkony.
+naéi, waalini to ngesa
+maaro muudum.
+(bimbita'on,
+cukalony didony nanirte)
+a wii dum,
+mbada lekkony kony he(kufa,
+- kufa na ho ko..
+hono o wiete titi ) faandu.
+wii dum wad lekkony kony
+he faandu,
+njoodina to ngésa maada,
+awa ko ni, Penda wadi noon.
+bimbi ta'on.
+nauliraabe muudum njahi to
+faro,.
+cukalony muen di ndiiwa
+colli.
+"Go and tell Penda,
+to go to the bush,
+and take sticks of dukume,
+two sticks of dukume -
+equal in size.
+Take them, lay them down in her
+rice field."
+Well,
+Penda went to the bush
+(peeled saplings of dukume)
+cut saplings of dukume,
+peeled them,
+two equal little sticks,
+took them, laid them down in
+her rice farm.
+(In the morning,
+two children were heard)
+She told her,
+to put the sticks in a (bag,
+a bag, or
+what was it called again) - a gourd.
+She told her to put the little sticks
+in a gourd,
+and set it down on her farm."
+So, Penda did this.
+In the morning,
+her co-wives went to
+the rice swamp.
+Their little children were driving
+away the birds.
+ngesa Penda tai wontii
+dumanin,
+cukalony didony nder faandu
+to,
+di njima, di kella, di ngama,
+hai collel 6attaaki ngesa mun,
+hai collel,
+awa ko ni,
+maaro ko hela,
+Penda maaro heewi
+(heewi kufa,.wona kufa de !
+heewi ngum - wona ngum de
+eeyi ngum ...ngum)
+ngum laamdo ,
+hebbini ngum de muudum fou,
+ha hingal tibi goddi
+hakke maaro Penda
+ko heeuno ko,
+ni, nauliraa6be muudunm
+kersi titi.
+kono mbi yo:
+"he fado tan,"
+laamdo wii yo
+"en njiiat ha joo.”
+okki nauliraafe Penda be
+ts so. .
+na'i, wiige,
+okki kala dum wiige,
+okki Penda ngaari,
+"Hey ;
+Penda's farm had become
+changed (there were)
+two children in the gourd
+there,
+were singing, clapping, dancing.
+not a little bird approached her farm
+not one little bird.
+The rice was to be cut.
+Penda's rice was plentiful
+(so much it filled the storage bins-
+filled the storage houses - it wasn't
+houses... store houses )
+yes.
+the king's store houses,
+it filled them all
+until in the end he had to make other
+because Penda's rice
+was so plentiful.
+So, her co-wives
+were shamed again.
+But they said:
+let us just wait.”
+and the king said:
+"We shall soon see."
+He gave Penda's co-wives
+cows - milk cows,
+he gave each a cow in milk.
+he gave Penda a bull,
+wii dumen yo: "gooto kala told them: "Each one
+no addan am kosam, should bring me sour milk,
+no gira na'i muudum di, should milk her cows,
+addan am dam kosam, and bring me the sour milk
+ko mi nyaltori." for my breakfast."
+awa , ko ni. So, that was the situation.
+Penda noddi Buubel Penda called Little Fly
+wi dum: "Buube and said: "Little Fly,
+yah wi inna am yo: go and tell my mother
+hingal noon mi semtat, finally I shall be shamed in this way
+sabu ; min ko ngaari tam mi, because it is a bull that I have,
+min hono hen ngittiram mi how am I to obtain (fresh)
+6Siraadam to ngaari milk from a bull
+ha mi wada dum kosam,? to make sour milk ?
+nauliraasbe am be fou All my co-wives
+di tami wiigeeje (biige). have cows in milk."
+awa, ko ni. Well, that was the situation.
+inna mun neéli Buubel, Her mother sent Little Fly,
+wi dum: "yah mbia and said: "Go and tell
+Penda (no 6an korel muudum, ) Penda(that she should take her little
+. calabash)
+no 6an Sirdugal muudum, that she should take her milking
+calabash,
+yaha, tawi ngaari muudum and go, and when she finds her bull
+di hanya, urinating,
+no sakku 6irdugal muudum, she should fill the milking calabash,
+na6ta to cuudi , take it home,
+yoowa to dou kaggu, put it high up on the platform,
+hippa, joodo, cover it, sit down (=wait)
+debba ; laara,"
+awa ko ni.
+nauliraasbe Penda si njahi
+to wuro han,
+na'i muen di Sire,
+mbia: "ha,
+awa, hingal noon en njiiat
+Sia semtataa,
+an mbiete do mbo semtataa o,
+ndaaren hoto hen,
+neaeri ittata fbiraadam,"
+na, Penda wiaani hai huunde ,
+5ani korel muudum,
+yahi, fadi ha ngaari muudum
+fudi diccaade tan, sakki,
+hempini tan,
+5ani korel muudum kandye
+na6éti to cuudi ,
+yoowi to dou kaggu muudum,
+yernaa ni he hoore muudum,
+bimbi laemdo wi Penda yo
+no addu kosam muudum,
+Penda jippini horde muudum
+tawi ko kettungol,
+kettungol 6olol,
+kosam dam heewan-1i to
+ketturgol.
+be quiet, and see what happens."
+Penda's co-wives when they went
+to the herd,
+and their cows were being milked,
+would say: "Yes,
+well, finally we shall see
+if she will be shamed.
+it was said she could not be shamed.
+We shall soon see
+if a bull will produce milk."
+So, Penda said not a thing,
+(but) took her little calabash,
+and went, and waited until her bull
+began to urinate, and filled it.
+As soon as it was finished,
+she took her little calabash of urine,
+and carried it home,
+and put it high up on her milk platform
+and kept quiet.
+In the morning the king asked Penda
+to bring him the sour milk.
+Penda took down her calabash
+and found it had become cream,
+pure cream,
+the sour milk was full
+of cream.
+ni laamdo.wia yo:
+"he, awa,Penda, an
+waawaani ma semtinde,
+. en
+an 4 oo "
+Siko, ha joosnjiat.
+ni, wi dum yo:
+"janngo ko callie paala mi
+ngaddana mi,"
+awa, tai noon,
+on waktu wonaywaktu calle,
+tai calle caami no.
+Penda n€éli Buubel wi dum:
+"yah mbia inna,
+on nyan noon, mi semta,
+calle caami,
+kono laamdo wi yo:
+janngo no mi nafan dum
+calle,
+awa, ko ni
+Buubel yahi haalan-i
+inna muudum,
+inna muudum wi dum,
+"yah mbia Penda no yaha
+to calle,
+So0ora hen kaakaale de dantan,
+addu he korel muudun,"
+ni, yahi
+Booroyi kaakaale calle,
+addi, hippi,
+The King said: "Hey,
+well, Penda, you,
+I could not shame you,
+but stillwe shall see."
+So, he said to her:
+"Tomorrow I want you to bring
+me challe fruit."
+Well , it happened
+that the time was not the season
+for challe, the challe fruit was
+out of season.
+Penda sent Little Fly and said:
+"Go and tell my mother,
+on that day, I shall be shamed,
+the challe are out of season,
+but the king has said
+tomorrow I should bring him
+challe fruit.
+So, that was how it was.
+Little Fly went and told
+her mother.
+Her mother told him:
+"Go and tell Penda to go to
+a challe tree,
+and strip off some leaves,
+and bring them in her little calabash.
+So, she went,
+stripped the challe leaves,
+and brought them, and covered them,
+yoowi to dou kageu,
+bimbi jippini,
+tawi korel di heewi tep
+calle,
+na6i, wii /laamdo | ‘hin.'
+yimbe 6e fou mbii:
+"he | anndu noon o
+semtintaake,'
+yo:
+awa, laamdo wii dum/"he."
+wi dum: "“Penda an noon
+mi semtina ma de {"
+wi yo: "joojoo 0, han
+nyande arti,
+lebbi sappo he didi,
+nyan., hitaande, si arti,
+ha ni nyande wootere
+na yautu (si arti 7?)
+mido faala kala debbo am,
+addana kam 6§i66e am to
+banta,
+kollen aduna o fou,
+wondema 6é ko 6ibte am
+..reufe am he S5id6e am,"
+tai noon, Penda kany alaa
+hai biddo,
+waawataa hefde si6bbe.
+nii, Penda neli Buubel titi,
+"yah wia inna,
+wii dum:
+laamdo wi:
+placed them high on the platform,
+In the morning she took them down.
+and found the little calabash
+completely full of challe fruit,
+took it, and said to the king, "Here’
+Everybody said:
+"Hey, know that she cannot
+be shamed."
+Well, the king said: "Hey,"
+and told her "Penda, as for you,
+I will shame you."
+He said: "Now,
+when this day comes
+twelve months from now,
+next year,
+when this day
+comes back,
+I want each of my wives
+me
+to bring/my children to
+the bantaba,
+to show the whole world,
+that these are my children,
+my wives and my children."
+It happened, Penda had not
+even a child,
+she could not have children.
+So, Penda sent Little Fly again,
+"Go and tell mother,
+and said to him:
+the king said:
+hitaande han si arti,
+na min tawoyi dum to banta,
+min he 6i66e amen.
+joojoo o noon,
+an Wii no kam mi semtataa ,
+siko ngal, ngal mi
+semta,"
+inna muudum neéli Buubel.
+wii dum yo: "yah mbia
+Penda no yah to ladde,
+hela calbony didony dukume ,
+arta, wada dumen to faandu,
+moptat to futu muudum,"
+awa ni, Penda wadi noon
+konya pechony dukume
+ngonti cukalony.
+mauni, he mauni , he mauni.
+Penda uddi suudu muudum ,
+hai gooto nattaani ton.
+yimée nanat cukalony,
+di nin pija,
+Siko hai gooto meeda
+dumen yiide.
+Penda wii yo: hai gooto
+yiata cukalony muudum ,
+ha nyande poti ya-de to
+banta,
+reuse laamdo mbia:
+"Hoi, woti danko de !
+a year from today,
+I am to meet him at the bantaba,
+our
+with my children.
+Now indeed,
+you told me I should never be shamed,
+but this time, this time I
+will be shamed."
+Her mother sent Little Fly,
+and told him: "Go and tell
+Penda she is to go to the bush,
+and cut two little branches of dukume.
+come back, and put them in a gourd,
+and keep it in her basket."
+Well then, Penda did so,
+those slivers of dukume
+turned into children,
+and grew and grew and grew.
+Penda closed her house -
+not a single person would go in there.
+People heard children
+playing,
+but not a single person
+ever got a glimpse of them.
+Penda said no one
+should see her children,
+until the day they were required
+to go to the bantaba.
+The king's wives said:
+"Hey, don't believe it !
+Bic
+wons goonga de }!
+hai njiien,”
+awa, nyande laamdo wii
+noon njaha to banta,
+nauliraaBbe Penda fiu
+Sani 6iébe muen,
+looti dumen ha laa6si
+nyoutan=i dumen lau,
+ngjgaili, njaili dumen
+na6bi to banta,
+awa, ko ni
+laamdo joodi to panta,
+reuse muudum fou ngari
+Sina Penda,
+laamdo neli, wi dum,
+"yah mbia Penda,
+midén padi.
+Ko kany tan joo
+min padi.
+ho addata 65i66e muudum,
+mi njiat."
+Penda wi neélaado wi yo:
+"yah mbia laamdo,
+6idse am punntataa
+no addu no wertan
+dumén do njaa6i,
+ha njottoto to banta to,"
+laamdo neéli yim6e
+ngaddoyi cadye.
+It is not true !
+Don't believe it !
+until we see."
+Well, the day(came) the king said
+they were to go to the bantaba,
+Penda's co-wives all
+took their children,
+washed them until they were clean,
+dressed them up finely,
+and rushed then,
+and took them to the bantaba.
+Well, that is the way it was.
+The king sat at the bantaba,
+all his wives came,
+except for Penda.
+The king sent a message, and said,
+"Go and tell Penda,
+we are waiting,
+It is her alone
+we are waiting for,
+that she might bring her children
+for me to see.”
+Penda said to the messenger:
+"Go and tell the king,
+my children will not come out
+until he brings something to spread
+for them where they tread,
+until it reaches to the bantaba."
+The king sent people
+to bring bamboo mats.
+mberti cadye de ,
+gila to suudu Penda ha to
+banta to,
+Penda funnti, laari,
+wi nelaado,
+wi dum: "yah mbia yo laamdo
+cadye de carfat 6i65e am,
+wi dum no wertu ko
+Suri um , ko wonaacadye."
+laamdo nuloyi base,
+base de mberta gila to
+suudu Penda haa to banta,
+Penda wii laamdo
+no wertu hen bajaaji gude.
+laamdo néloyi nelaafe
+muudum , ngari,
+mberti mbajjuuje ,
+gila to suudu Penda
+haa to banta,
+ni Penda funntini sSikkony
+muudum didony,
+cukayel gorel he de'el,
+funntini dumen to dammugal
+do tan,
+aduna o fiu wonti baanaani
+18mdo neli wi yo:
+"yah wioya Penda
+Si tai ko nii addirta
+5i66e muudum han no
+ruttito."
+They spread the mats
+from Penda's house to the
+bantaba.
+Penda came out, looked,
+and said to the messenger,
+said to him: "Go and tell the king,
+bamboo will prick my children,
+tell him to spread
+something better, not bamboo."
+The king sent woven mats.
+The mats were spread from
+Penda's house to the bantaba.
+Penda said to the king
+that he should spread cloths (blanket
+The king sent his messengers
+they came,
+and spread blankets.
+from Penda's house
+to the bantaba.
+Thus, Penda brought out
+her two little children,
+a little boy and a little girl.
+As soon as she brought them out to
+the door,
+the whole world changed to green.
+The king sent a message:
+"Go and tell Penda,
+if that is the way she brings out
+her children,
+she should go back."
+Penda ruttiti,
+nattini 6iS56e muudum,
+aduna o wonti no waa no,
+funntini dumen titi.
+aduna o fiu wonti gorombodo.
+laamdo wi "yah wioy yo Penda
+Si tai ko ni 6i6se muudum
+ngartata tan,
+no ruttu dumen,"
+Penda rutti 6i665e muudum
+titi.
+aduna wonti no waa no,
+funntini dumen titi,
+dula o fiu wojji coi.
+a wiat ko dylidyam wooda.
+laamdo wi "he, yah wioya
+Penda yo:
+Si tai 6i65e mun 6be
+ngarata han,
+no accu don,
+Si tai ko ni tan,
+Penda funntini 6i66e muudunm,
+aduna o wonti no waa no,
+reggini dumen,
+nyaadyi, nyaadyi ha to banta
+to laamdo.
+kala njiido kony cukalony
+Cwia)
+"he, kony cukalony
+Penda returned,
+took her children in.
+The world became the way it was
+before.
+She took them out again.
+The whole world became orange.
+The king said "Go and tell Penda
+if that is the way her children
+are coming out,
+she should take them back."
+Penda took back her children
+again.
+The world became the way it was befor
+She took them out again.
+Everywhere became very red,
+like blood.
+The king said: "Hey, go and tell
+Penda,
+if that is the way her children
+come,
+leave off there,
+if that is the only way."
+Well, that is the way it was.
+Penda took out her children again,
+the world became the way it was before
+She led them,
+they marched, marched to the bantaba,
+to the king.
+Everyone who saw those children
+(exclaimed): "Hey, those children
+moddyi mbaadi, are beautiful.
+kony cukalony mbeidi. Those children are beautiful.
+he mi meeda yiide 6ibse I have never seen children
+no 6e nii. like those.
+he koni goram 6e di mbeidi, Hey, indeed, those children are
+beautiful.
+reuse laamdo kaen he The king's wives and
+yer
+cukale muen mbon6be naari, heh:" their children are ugly, indeed.
+Ben fiu ndaari kony cukalony They all stared at those children,
+ndaari dumen, ndaari dumen stared at them, stared at them,(and)
+kori ittude gite muen could not take their eyes off them,
+Kony cukalony hakke on account of the children's
+ko mbeidi ko. beauty.
+laamfo wi yo kaen fou, The king told them all (that)
+Jgoojoo o acci dumen now he woiild leave ‘thom alone,
+joo kany kam waawataa now he could not
+semtinde Penda, shame Penda.
+Penda woni debbo muudum joo, Penda was his wife now.
+kany ko Penda tan faala debbo. It was Penda alone he wanted for his
+wife.
+awa ko ni. Well, that's the way it was.
+6Seya reupe laamdo The wives of the king,
+nauliraa6e Penda Penda's co-wives,
+fou deule muen caaki. all their marriages were broken.
+heddi Penda tan, There remained only Penda,
+kany he 6166e muudum, and her children
+he laamdo, with the king.
+ni, taalol foti, That's the end of the tale,
+taalol dimaale, a tale of lies,
+di na yaha, it has gone,
+fi na arta, it has come back.
+(Washington, D.c. 1975)
+A version of this tale written In English
+"She that would not be shamed-
+the three tasks of Penda'' by 'Ndungu' , was printed in the Gambian magazine
+Ndaanan Vol.2, No.1, March 1972, 30-32.
+
+## 0016 | (11) THE RIVER MONSTER
+ngonoodo Suri ko alaa
+no don,
+debbo gooto won no,
+tai ko reedu molanteendu
+Alla,
+yahi dyoogol to maayo,
+fyoogi ha hempini,
+hoori ronnditaade,
+dari to dan maayo do,
+Wi yo: "He, Alla }
+mi anndaa hono mbada mi han,
+hombo ronndita kam ?"
+nyirtotal nyirti arde,
+wi dum: "hn, mi
+ronnda ma,"
+wi dum: "eam,
+neunina kam faka,
+Alla dandu !"
+ni, nyirtotal ruttiti,
+linngu ari, wi dam yo:
+"hn, mi walla ma,"
+wi dum: "cam,
+njeitina kam faka,
+Alla sur dandu."
+linngu ruttiti to maayo.
+
+## 0017 | i. Cam
+One who was there is better than
+one who was not there.
+There was once a woman.
+It happened that she was far advanced
+in pregnancy.
+She went to the river to fetch water.
+She drew water until she had
+finished.
+but was unable to raise it to her hea:
+again.
+She stood on the river bank,
+and said: "Oh, God !
+I don't know what I am going to do no
+Who will put the load on my head ?
+A worm crawled up,
+and said "Here, I
+will help you put the load on your
+head." "Cham !
+She replied
+you will make my jar slimy.
+God forbid."
+So the worm went back.
+A fish came, and said to her:
+"Here, I will help you."
+She replied: "Cham.
+you will make my jar smell,
+God forbid !"
+The fish went back into the river.
+An exclamation of disqust.
+maayo ngo iirti,
+ngabbu funnti.
+wi dum: "hn, mi walla ma,"
+1 tt
+wi dum: "“a-a,
+wi dum: "a dyakkoya kam."
+ngabbu ruttiti to maayo,
+kala kuulel ngonongel
+to nder maayo,
+funnti, wia dum:
+"mi walla ma."
+wi dum: "hani,"
+Awa, ko ni, heddi
+kuulli maayo ngo tan,
+maayo ngo iirti, iirti,
+iirti,
+moddi ribic, ribic, ribic,
+iirti, iirti, iirti,
+woni baanaani Solo,
+iirti, iirti, iirti,
+wojji coi, coi, coi,
+coi, coi, coi,
+awa, iirti, iirti,
+iirti,
+wonti no waa no.
+kuulli maayo ngi funnti,
+wi dum: "he, debdbo."
+wi dum: "si mi ronndima han,
+hodum ngokkata kam ?"
+woni bala, Surdo bula
+dirti, dirti, iirti
+The river stirred up,
+a hippotamus came out,
+and said: "Here, let me help you."
+She replied: ''No."
+She said: "You will eat me."
+The hippo went back into the river.
+Each little creature that was
+in the river
+came out, and said to her
+"Let me help you."
+She replied: "No."
+So, then, there remained
+only the river monster.
+The river stirred, and stirred,
+and stirred,
+and became very muddy,
+and stirred and stirred,and stirred,
+and became deep green,
+stirred and stirred, and stirred,
+and became very, very, red.
+Well, it stirred and stirred,
+and stirred.
+and became the way it was before.
+The river monster came out
+and said to her "Hey, woman."
+and went on “If I raise your load,
+what will you give me ?"
+it became blue, deep blue,
+it stirred and stirred and stirred.
+o wii dum yo: She said to him:
+"ko won to reedu am ko, "What is in my belly,
+Si woni gorko, if it is a male,
+wona kaSdiijo ma. he will be your opponent.
+si woni debbo, debbo maada," if female, she will be your wife."
+awa, ni, dyepti faka o, Well, he took the pot,
+kuulli ngi ronndi dum and raised it
+ha to pelle, to her ankles.
+ronndi dum haa to pelle, When he raised it to her ankles,
+wi dum: "Hn, debbo, he said: "Hey, woman,
+Si mi ronndi ma, if I raise it for you,
+hodum ngokkata kam ?" what will you give me ?"
+wi dum: yo: She said:
+"ko won to reedu am ko, "What is in my belly,
+Si woni debbo, debbo maada , if it is a woman, (will be) your wif
+si woni gorko, if it is male,
+kafdiijo ma." your opponent."
+ronndi dum haa to koppi, He raised it to her knees,
+wi dum : "he, debbo, and said to her: "Hey, woman,
+mido ma ronnda de ! I am raising it.
+Si mi ronndi ma, If I raise it for you,
+hodum ngokkata kam ?" what will you give me ?
+wi dum: " She replied:
+si woni gorko, "If it is a male,
+wona kabdiijo ma, he will be your opponent,
+Si woni debbo, if it is female,
+debbo maada," your wife."
+ronndi dum haa to keesi, He raised it to her waist,
+wi dum: "debbo, and said: "Woman,
+mido ma ronnda,
+hodum ngokkata kam ?"
+"si woni debbo,
+debbo maada,
+wi woni gorko,
+kasdiijo ma,"
+ronndi dum ha to balbe,.
+wi dum : Hn, debbo,
+mido ma ronnda, de $
+hodum ngokkata kam ?"
+"si woni gorko,
+ka6diijo ma,
+Si woni debbo ,
+debbo maada,"
+roondi dum ha njotti
+to dou hoore,
+kuulli ngi wii dum:
+"hn, mi ronndii ma."
+wi dum: "hodum
+wii dum yo:
+"si woni gorko
+wona ka6Bdiijo,
+si woni debbo,
+debbo maada,"
+ni.
+kKkuulli ngi wi dum
+"awa, uw
+ruttiti nder maayo,
+I am raising it,
+what will you give me ?"
+She replied:
+"If it is female,
+your wife,
+if it is male,
+your opponent."
+He raised it to her shoulders,
+and said: “Hey, woman,
+I am raising it for you !
+What will you give me ?"
+She replied:
+"Tf it is male,
+your opponent,
+if it is female,
+your wife."
+He raised it until it reached
+above her head.
+The monster said to her:
+"Hn, I have raised it for you,"
+He said : "What
+will you give me ?
+She said:
+"If it is male,
+he will be your opponent,
+if it is female,
+your wife."
+So, the monster said:
+"Very well."
+and went back into the river.
+depbo hooti,
+ko ni, jippid.
+jippii debbo.
+awa, wi cukayel deyengel
+Mairam,
+Meiram woni, woni, woni,
+ha mauni,
+ha woni bamma ,
+hempii.
+tai noon kuulli ngi di fadi.
+ha Mairam wona bamma,
+nyande Mairam hempi,
+on nyan kuulli ngi pari
+no dum arande,
+on nyan Msiram kany he
+fulaneesbe muudum 6e fiuu,
+he kambaane 6e muen,
+di kiiri to diure,?*
+di nduukni dula o fiu,
+di le6a tan, di le6a,
+di njala to, di Soilondira to,
+awa, iwi to
+kuulli ngi
+maayo to, di yima,
+di ara to saare to.
+ma jinjilo di to lei,
+ma jinjilo di to lei.
+"Mairam
+Mairam
+Meiram en di nin nduukni,
+nanaani kuulli nei di ara,
+di yima,
+
+## 0018 | i. diure:
+The woman went home.
+So, she gave birth,
+gave birth to a girl.
+Well, she called the little girl
+Mairam.
+Mairam was there,
+until she grew up,
+until she was adolescent,
+ready for marriage.
+It happened that the monster was
+waiting,
+until Mairam grew up,
+When she was ready for marriage,
+then the monster prepared
+to come for her.
+On that day Mairam and
+all her companions,
+and their boy friends,
+were spending the evening at the diur
+and were making a noise everywhere,
+talking and talking,
+laughing, and flirting.
+Well the monster rose out
+of the river and was singing,
+and was coming towards the village.
+is below,
+is below."
+"Mairam majinjilo
+" Mairam majinjilo
+Mairam's people were making a noise,
+and did not hear the monster coming
+and singing.
+The platform on which people sit.
+ha gooto he muen njentiti tan,
+nani kuulli ngi:
+"Mairam ma jingjilo di to lei,
+Mairam ma jinjilo di to lei.
+kuulli ngi di ara,
+wi yo: "he | njente de
+njente, njente,
+min mi nani huunde de,
+njente,"
+Sen mbi dum yo: "he kaari an,
+ko ni dumanin da ?
+an hodum hen cikku da ngon da
+wota tampin yim6e de, wai.
+hodum hen nan da."
+wi dum: "njente tan,"
+sali dum dankaare,
+ni, kKuulli ngi di ara,
+di yima:
+"Mairam ma jinjilo di to lei,
+Mairam ma jinjilo di to lei.
+ni, cukayel goongel] he muen
+njentiti.
+gooto he muen njentiti_
+kankala ,
+/ nani dum, wi yo:
+"he, anndu noon, kaari ko wi
+ko goonga de ! njente."
+di woodi ko yimata
+to ngada saare to,
+ni, kaen fou njentii
+ba
+awa ,
+until one of them listened,
+and heard the monster:
+"Mairam majinjilo is below,
+" Mairam mafinjilo is below,"
+The monster was coming,
+(The youth) said "Hey, listen,
+Listen, listen.
+I heard something,
+listen."
+They said to him: "Hey, so and so,
+what are you up to ?
+what do you think you are ?
+Don't trouble people
+with what you heard."
+He replied: "Just listen."
+They refused to heed him.
+So the monster kept coming,
+singing:
+"Mairam majinjilo is below,
+" Mairam majinjilo is below."
+So, one of the other children
+listened,
+As one of them listened,
+he heard it, and said:
+"Hey, know what so and so said
+is true ! Listen ! '
+There is something there singing
+outside the village.
+all listened.
+Well, in this way,
+be ngenti tan,
+Se nani kuulli nei di yima:
+"Mairam ma jinjilo di to lei.
+Mairam ma jinjilo di to lei."
+mbo wi yo: "Yeh, Mairam,
+a nani,ko an, inde maada
+nei kuulli yima tan,
+yeh, Mairam, a nani.
+kuulli ngi ko an arantan-i,"
+kaen fiu caakii.
+kala dogi,
+hooti to muen,
+coki dammude muen,
+Mairam dogi to muen,
+tawi inna muudum soki
+dammugal suudu muén,
+noddi o noddi,
+inna mun sali dum danxaade,
+ba muudum wi immoto
+uddita kala,
+inna muudum wia dum yo:
+"a memta kam gali de !
+a memta kam gali."
+ba o waalo,
+hoori immaade,
+ni, Mairam hoori hefde ho
+to yahi,
+joodoyi to diure.
+As they listened,
+they heard the monster singing:
+"Mairam majinjilo is below,
+Mairam majinjilo is below."
+One said: "Hey, Mairam,
+do you hear, it is you, it is your
+name the monster is singing.
+yeh, Mairam, do you hear ?
+it is for you the monster has come."
+They all scattered,
+and each ran off,
+and went home,
+and locked their doors.
+Mairam ran home,
+but found her mother had locked
+their house door.
+However much she called,
+her mother refused to answer her.
+Every time her father wanted to get u
+and open the door,
+her mother would tell him:
+"Cif you open), you will not touch my
+waist beads, you will not touch my
+waist beads."
+The father lay down,
+and would not get up.
+So, Mairam did not have any place
+to go.
+and sat down on the diure.
+kuulli nei yima,
+yimi kala Msiram nocto dum:
+"Mairam ma jinjilo di to
+Mairam ma jinjilo di to
+Mairam nooti dum yo:
+“inna am, yo, ba am, yo.
+mi anndaa ko wite ma to
+ngada saare to.
+Mairam ma jinjilo di to
+ni, kuullii ngi di ara,
+di ara, di ara, di ara.
+"Mairam ma jinjilo di to
+Mairam ma jinjilo di to
+Mairam nooto dum:
+“inna am, yo, ba am, yo.
+mi anndaa ko wite ma,
+to ngada saare to,
+Mairam ma jinjilo di to
+kuulli ngi ari,ha foti
+to cadyal galle muen do,
+"Mairam ma njinjilo di to
+Mairam nooti:
+"inna am, yo, ba am, yo,
+mi anndaa ko wite ma,
+to ngada saare to,
+Mairam ma njinjgilo di to
+kuulli ngi dyeeni cadyal
+naati to nder galle,
+Si arana Mairam:
+'Mairam ma njinjilo di to
+Mairam nooti:
+"inna am.yo, ba am, yo.
+mi anndaa ko wite ma,
+Mairam ma njinjilo di to
+kuulli ngi di ara, ara, ara
+ari ha tiimi Mairanm:
+Each time the monster would Sing,
+Mairam would answer him:
+"Mairam majinjilo is below,
+lei,
+Mairam majinjilo is below."
+dei."
+Mairam would answer him:
+I do not know what is calling me,
+at the back of the village,
+lei," Mairam majinjilo is below."
+In this way, the monster kept coming,
+coming and coming, and coming.
+"Mairam majinjilo is below,
+lei,
+Mairam ma jinjilo is below."
+lei."
+Mairam would answer him:
+I do not know what is calling me,
+at the back of the village,
+lei." Mairam majinjilo is below."
+The monster came until it reached
+their
+the fence of the compound.
+lei." "Mairam ma njinjilo is below."
+Mairam would answer:
+I do not know what is calling
+at the back of the village,
+Mairam ma njinjilo is below."
+me,
+lei."
+ngal, The monster climbed the fence,
+and entered the compound,
+and came towards Mairam.
+lei," "Mairam ma njinjilo is below."
+Mairam answered:
+I do not know what is calling me,
+lei." Mairam ma njinjilo is below."
+The monster kent coming,
+until it stood over Mairam:
+yo: "Mairam ma njingjilo di to lei." "Mairam ma njinjilo is below."
+Mairam nooti: Mairam answered:
+I do not know what is
+me. Mairam manjinjilo
+"inna am, yo, ba am, yo,
+mi anndaa ko wite m4,
+Mairam ma njinjilo di to lei."
+calling
+is below.
+kuulli ngi 6bani Mairem,
+ronndi, hai6bi to maayo,
+di yima:
+"Mairam ma jinjilo di to lei."
+Mairam nooti:
+"inna am, yo, ba am, yo.
+mi anndaa ko wite ma,
+Mairam ma jinjilo di to lei,"
+Kuulli ngi no wi no di nin
+na6ba Mairam tan,
+kambaane Mairam o sanoyi giadi
+muudum ,
+wi di fella kuulli ngi
+ari
+maayo,
+cw@awee
+ni. kuulli ngi darii.
+wi um: "he | ba am,”
+wi dum: "an ado tiidi reedu,
+kono mi accirima Mairam,
+sabu a holli kam,
+ngikki maada Buri ngjikki am.
+giddi maada si a felli,
+naatataa kam,
+Mi wara ma,
+mi waawa ma wara de.
+mi na6ba Mairam,
+kono an, ko ado suusi reedu,
+The monster took Mairam,
+put her on its head,
+the river, singing:
+"Mairam ma njinjilo is below."
+Mairam answered:
+I do not know what is calling me
+Mairam majinjilo is below."
+When the monster was about to
+carry off Mairam,
+her boy friend went and took his
+gun,
+and came, and was about to shoot
+the river monster.
+But the monster stopped,
+and said: "Hey, my friend,"
+and continued "you are very brave,
+but I will leave Mairam with you,
+because you showed me,
+your love for her is greater than
+mine,
+your gun,
+if you had shot,
+would not have touched me,
+I would have killed you.
+I am able to kill you,
+and take Mairam,
+but you, you are brave.
+and set off for
+joojoo o, mi wadat fii
+Alla,
+mi accirama Mairan,
+kono mi haalana ma,
+Mairam, inna muudum
+okku no kam dum,
+tai ko reedu,
+yah no to maayo dyoogoya,
+de
+kori he6/ ndonndu do dum,
+ndonndu mi do,
+wi kam yo:
+yo, ko hefi kala,
+Si woni gorko.
+wonat ka6diijo am,
+si woni debbo, wonat debbo am,
+wi, joo noon ko debbo am
+ngarano mi,
+ko noon, mi accirima dum,
+yah,"
+ni, acci Mairam he kambaane
+muudum,
+ruttiti to maayo,.
+Mairam en kootito cuudi.
+hi taalol foti,
+taalol dimaale,
+di na yaha,
+di na arta,
+(Washington, D.c. 1975)
+Now, I will do it for
+the sake of God,
+and leave Mairam for you.
+but I will tell you,
+Mairam's mother
+had given her to me,
+when she was pregnant,
+when she had gone to the river to
+fetch water,
+and was unable to lift (the pot).
+I raised it for her there.
+She told me:
+whatever she had,
+if it was male,
+would be my opponent.
+if it was female, would be my wife.
+it is my wife
+So, now,
+I have come for.
+However, I will leave you with her.
+So, he let Mairam and her boyfriend
+go,
+and returned to the river.
+Mairam and her friend went back home.
+So that's the end of the tale,
+a tale of lies,
+There it is going away,
+There it is coming back,
+
+## 0019 | (12) HARE AND HYAENA
+tal taale, Here is a tale.
+ngonoodo Buri ko One who was there is better
+alaa no don. than one who was not there.
+fowrual waddu no he Hyaena once quarreled with
+waaji bojel. Friend Hare.
+nyande wootere njaha no raddo, One day they went hunting,
+tawi laabi didi, peccondiri, there was a fork in the road,
+ngari, ha tawi laasi di they came to where the road
+peccondiri, forked.
+waaji bojel wi fowrual yo: Friend Hare said to Hyaena;
+"an, 6an nanal, "You take the left,
+min mi Sana nyaamal." I will take the right."
+fowrual wii dum: yo, eeyi, Hyaena said to him, "Yes,
+an nyaamo da yade, you will be eating away,
+min mi nano yade, I will be starving away,
+an 5an nanal, so you take the left,
+win mi bana nyaamal," I will take the right."
+/ waaji bojel wi dum: Friend Hare said to him,
+"yo, awa," "All right, I agree."
+ko noon, So that's the way it was.
+"si en ngarti han, But when we return,
+en kauri do de ! we should meet here,
+ndaaren ko gooto kala ko ke6i." and see what each has obtained."
+fowrual wii dum: "awa," Hyaena said: "Very well."
+nii, waaji bojel Bani nanal, So, Friend Hare took the left,
+fowrual Bani nyaamal, Hyaena took the right.
+fowrual yahi, yahi, yahi
+tawoyi kojojaaje keeude,.
+nangi kojojaaje ,
+hebbini kufa muudum,
+di dyakka kojojaaje,
+di hocca, di dyakka,
+ha hebdbini kufa muudum,
+waaji bojel kany yani,
+yahi tawoyi wu leggal.
+wia yo: "bo nar", udditi.
+tawi ton njumri,
+nyaami njumri, nyaami |
+nyaami ha haari tep.
+hebbini dumanin muudum
+- sasayél]l muudum,
+wi yo: "bo kip."
+wu o uddi,
+awa, waaji bojel hooti, nako,
+nangi laawol, ruttiti,
+tawoyi fowrual to laa6i
+di peccondiri do,
+wi dum: "waaji fowru,
+hodum an ke6S da,?"
+fowrual itti kojojaaje
+muudum, wi dum "meed",
+waaji bojel meedi,
+wi "cam, cam, cam,
+kojojaaje."
+wukkiti dum,
+tuuti dum to.
+Hyaena went on and on,
+and found many beetles,
+he gathered the beetles,
+filled his bag,
+chewed the beetles,
+gathered them, chewed them,
+filled his bag.
+As for Friend Hare he went off,
+and found a hollow tree.
+When he said "bo ngar", it opened.
+He found honey there.
+He ate the honey, and ate
+and ate until he was completely full.
+He filled his (what's its name)
+-his little bag,
+(When) he said "bo kip",
+the tree closed up.
+Well, Friend Hare went home, I mean,
+took the road back, and returned
+and found Hyaena at the road
+fork there.
+He said "Friend Hyaena,
+what did you get ?"
+Hyaena took out his beetles
+and said "taste them,"
+Friend Hare tasted them,
+and said, "Cham, cham, cham,
+beetles."
+and spat them out,
+spat them out.
+7 ge
+wi dum yo: "fado min, He said to him: "Wait,
+mi meed_na ma." let me give you a taste."
+loppi kollel muudum to He put his little finger into
+sasa muudum, his bag,
+meedni fowrual, and gave a taste to Hyaena.
+fowrual meedi njumri ndi tan, As soon as Hyaena tasted the honey,
+nyatti kollel waaji bojel, he bit Hare's little finger,
+wi dum yo: and said to him:
+"si a haalanaani "If you do not tell me
+hoto hen keé da ndi njumri tan, where you obtained the honey,
+mi dyakkat kollel maada (ngel), I will bite your finger,
+mi heltat dum," and break it off.
+awa, waaji bojel wii dum, yo: Well, Friend Hare told him,
+"nangu ngal datal tan, "Take that path,
+Sia yahi, when you go,
+a tawat wu bohi, you will find a hollow baobab tree,
+a tawat leggi molanteengi Alla, you will find a wonderful large tree
+mbia 'bo nar," ya (?) uddito, if you say 'bo ngar' it will open.
+nNjumri ndi di to nder, The honey is inside,
+ko noon, Si a naati han, so, aS soon as you go in,
+uddoto, close it.
+Sia faala funtude han, When you want to go out,
+mbia: 'bo nar,' you should say "bo ngar".
+"bo kip'uddoto, "bo kip" closes,
+‘bo nar' uddito. " "bo ngar'' opens. "
+fowrual yahi, Hyaena went off, (saying)
+"bo kip, bo nar. "bo kip, bo ngar,
+bo kip, bo nar, bo kip, bo ngar,
+bo kip, bo nar." bo kip, bo ngar."
+yahi ha yotti to wu 6ohi to,
+"bo nar.", 6ohi ki udditi,
+yo:
+he fowrual meeda yiide
+njumri ko heewiri noon,
+fowru/nyaami. nyaami, nyaami,
+nyaami.
+metti ha tuggi hoore muudum
+nde he wu 6ohi,
+tai ko naati ko noon,
+wi'ti "bo kip,"
+ha dum uddito to Saawo muudum,
+gjoojoo fowrual di to nder
+di tan metta njumri,
+di metta, di metta, di metta,
+tuggi hoore muudum nde to wu
+6ohe to,
+yeejiti wondema
+njumri nakkoto neddo,
+awa, hebbini sasa muudum
+ha heewi,
+wi yo: "bo nar", udditi,
+wi di funnta,
+hoto hén waauta funntude,
+etti o etti,
+hoto hen tai, njaka hoore
+di nin nakki
+muudum nde,
+njumri legeal to.
+until he reached the hollow baobab.
+(He said):
+"bo ngar". The baobab opened,
+and Hyaena had never seen
+such a great amount of honey.
+Hyaena ate and ate and ate
+and ate.
+He licked until he pressed his head
+against the baobab tree.
+When he had come in,
+he had said "bo kip."
+and it closed behind him.
+Now Hyaena inside
+was licking homey,
+and licking and licking
+pressing his head against
+the hollow baobab tree.
+He forgot completely
+that honey would stick a person.
+Well, he filled his bag
+until it was full.
+He said "bo ngar," it opened,
+When he was about to go out,
+he could not move at all.
+However much he tried,
+not one bit, because his head
+was stuck
+to the tree with honey.
+njumri ki di nin nakki hoore
+muudum nde to leggal to,
+to nder wu to,
+fowrual foodi o foodi,
+foodi o foodi,
+foodi o foodi
+hoto o waauta iu de.
+fowrual woni don, woni don,
+woni don,
+ha waaji bojel di yauta no,
+wi dum: "Hye, fouru, an hodum
+mbatta do ha joo ?"
+wi dum "mi hori do iude."
+wi dum: "hn, etto,"
+hoto hen,
+wi dum: "awa, fad am,"
+waaji bojel yahi,
+Sanoyi siroyi loosel.
+ari, weedi ha na66idi (7)
+leemi waaji fowru,
+waaji fowru taddi,
+diwi ha nguru hoore muudum
+nakkiti, heddi to 6ohi to,
+he.
+wi yo han si nangi
+waaji bojel warat dum,
+na yos dum nguru hoore
+muudum,.
+waaji bojel dogi, dogi,
+dogi, dogi. dogi.
+(fowru) daddoyi dum,
+The honey had glued his head
+to the trunk
+inside the hollow tree.
+However much Hyaena pulled and
+pulled, pulled and pulled,
+pulled and pulled,
+he could not get out.
+Hyaena remained there for some time,
+until Friend Hare passed by
+and said "Hye, Hyaena, what are
+you doing here still ?
+He replied: "I am unable to get out
+of here. Hare said "Try."
+No result.
+Hare said: "Well then, wait for me."
+Friend Hare went,
+and took, and peeled a rod,
+and came back, and took all his
+strength and struck Friend Hyaena.
+Friend Hyaena jumped,
+and flew off leaving his scalp
+sticking to the baobab tree.
+Hey, he said if he caught
+Friend Hare he would kill him
+to pay for his scalp.
+Friend Hare ran and ran,
+and ran and ran.
+(Hyaena) went to chase him
+Waaji fouru arti Friend Hyaena came back,
+etti ha nakkiti tried until he loosened
+nguru hoore muudum, his scalp,
+Sakkito hoore muudum , and stuck it back on his head.
+yahi ... and went off..
+Hyaena and the Little Old Woman.
+yahi tawoyi He went and found
+maamayel di joodi Little Grandmother sitting
+to suudu mun, in her house.
+. talon ws "
+wi yo: "he, maama ," He said: "Hey, Granny,
+wi dum: "maama , jam nyalli." He said: "Granny, good afternoon."
+maamayel wi dum: Granny replied:
+"3am tan. hono nyallu da ?" "Peace only, how have you spent the
+tai noon, maama di nif. It happened that Grandmother
+tami wuro bee'i he baali, En. had a flock of goats and sheep,
+ko wuro baali, - a flock of sheep.
+fowrual wi dum: "maama , Hyaena said " Grandmother,
+mi ari pemmbaakam." I have come for you to shave my head.'
+maama wi dum: "Hey, fouru, Grandmother replied: "Heh, Hyaena,
+ado anndi noon, min, you know that I
+mi waawa, am not able,
+mi alaa laéi mbelki." I have no sharp knife."
+wi dum: "Yo, eeyi, maama , He said "Yes, Grandmother,
+an kam femmba'm tan, just shave my head.
+a yiaani hoore am de Don't you see my head,
+no waa'yi. how it is.
+mido wuya no bete, My hair is very bushy.
+femmba,"”
+maama wi dum: “he, fowru,
+anndu noon lasi am ki
+welaani de ,"
+wi yo: “eh, an kam femmbu tan,
+maama 6&8ni lasel muudum
+nyibi tan,
+nguru fowru, nguru hoore
+fowru Bbakkiti yanoyi to,
+yo:
+fowrual wiy "yoo, maama,
+yoo am nguru hoore am,
+yoo, maama ,
+yosS am nguru hoore am,
+iar ko mbad da,
+yosS am nguru hoore am,"
+wi dum: "Hey, fowrual, awa,
+yah to ngum to,
+Banoy ton mbaalu."
+fowrual yahi to ngum,
+Sani - wonaangum-
+yahi to wuro to,
+Sani ton mbaalu,
+na6bi to muén,
+kany he Sira muudum
+he 5i66e muudum dyakki.
+fowrual kumni neu
+mbaalu tan.
+Soyaani titi arti,
+Shave it."
+Grandmother said: “Hey, Hyaena,
+you know my knife
+is not sharp."
+"He replied: "Well, just shave me."
+Grandmother took her little knife
+and as soon as she touched (his head)
+the skin of the hyaena-the scalp
+of the hyaena which he had stuck on
+fell off.
+Hyaena said: "Yes, Grandmother,
+pay me for my scaip.
+Yes, Grandmother,
+pay me for my scalp.
+Look what you have done.
+Pay me for my hair."
+She said: "Eh, Hyaena, well,
+go to the pen,
+take a sheep there."
+Hyaena went to the pen,
+took - it was not the pen-
+he went to the flock,
+and took a sheep,
+and took it home.
+He and his wife Sira
+and his children ate it up.
+When Hyaena had finished that
+sheep.
+after a little while, he came back
+wi yo: "Maama,
+yoe nguru hoore am,
+ha joo laar,
+an ittu no nguru hoore am.
+(wi dum), laar, yo6 am
+ha joo wattaake,"
+nii, fowrual nyande o nyande
+ara Gana baali maama di,
+maamayel hingal goram
+hori anndude no wadi.
+di tan wulla, di wulla,
+di tan wulla, di wulla.
+fowrual ari Bani baali,
+ngon no di to wuro maamayel
+to, fou, gootel, gootel,
+gootel. gootel, nabi,
+maamayel hingal heddodi
+ndamdi baali gooti.
+fowrual ari, wi dum:
+"maama , yoS am nguru
+hoore am,"
+maama wi dum: "Be , fowrual,
+ko ndamdi wotiri heddan-i
+kam,"
+wi dum: “kon accan am dum,"
+wi dum: "hani.,"
+wi dum: “a yodéata nguru hoore
+fowrual nasi ndamdi.
+again, and said: "Grandmother,
+pay for my scalp.
+Look at it even now,
+It was you who took off my scalp,
+(He said), Look, pay me,
+even yet it is not mended."
+So every day Hyaena
+would come and take Grandmother's
+sheep.
+After a while Granny was
+troubled about what to do.
+She kept crying, and crying,
+she kept crying, and crying.
+Hyaena came and took sheep,
+which were in Granny's flock,
+all of them, one by one,
+one by one , he took them.
+Granny eventually had remaining
+only one ram —~ the head of the herd.
+Hyaena came, and said:
+"Grandmother, pay me for my scalp."
+"Kh, Hyaena,
+Grandmother said to him:
+there is only one ram left
+for me."
+She said: "Please leave it for me."
+He said: "No."
+He said: "You will pay me for my
+scalp."
+Hyaena then took away the ram.
+awa, kaandi di yautu noon,
+yi'i maamayel di walla ,
+wi dum: "maama,
+hodum mbullata ?
+maamayel haalan-i dum.
+wi dum: “min de, ko fowrual
+ari do,
+wi yo no mifemmbu dum
+forse,
+femmbu mi dum.
+tai nguru hoore muudum di
+nin Sakkiti.
+wi yo ko min ittu nguru
+hoore muudum,
+nyaami baali am,
+baali am di fou,"
+awa, ko ni,
+kaandi wi dum yo.
+"nab am to wuro maada,
+to nguppu maada,"
+wi dum "ha66 am ton,
+wota wi dum hai huunde,
+Sio ari tan,
+ngokka kam dum,
+mbia dum no ara,
+mbia dum ko a moptu na
+kam,"
+ni fowrual ari,
+Well, Lion passed by,
+and saw Granny crying,
+and asked her :"Grandmother,
+what are you crying about ?"
+Granny told him,
+and said: “As for me, Hyaena
+came here,
+and asked me to shave him
+against my will (lit. by force).
+I shaved him.
+It happened his scalp was
+stuck on.
+He said that I took off his
+scalp.
+He has eaten my sheep-
+all of my sheep."
+Well, that's the way it was.
+Lion said to her:
+"Take me to your herd,
+to your flock,"
+and said " Tie me up there.
+Don't tell him anything.
+When he comes,
+give me to him,
+Tell him to come,
+Tell him that you have kept me back."
+So, Hyaena came,
+wi) "maama, yo6 nguru hoore am, and said): "Grandmother, pay for my
+scalp,
+maama , yoS nguru hoore am,
+mido anndi ado mopti
+ndamdi Surndi faynde ndi.
+hoto moptu da dum ? "
+maama wi dum: "fowrual am |
+kon accan am di,
+ko ndi tan heddan-i kam,”
+Fowrual sali,
+wi dum: "yo, maama ,
+si a okkaani kam
+ndamdi baali ndi tan,
+mi dyakka ma do, joo joo,
+joo, joo, hoore ma,"
+maama wii dum " awa ,
+yahan dum,"
+fowrual yahi to nguppu baali-
+to wuro baali -
+tawi ton kaandi,
+kany ma laaraani bom,
+Bani 6boggol ngol,
+yahi, foodi,
+wi di na6a to muen
+njaha no to laawol ni,
+hauri he waaji bojel,
+wi dum: "waaji bojel,
+soggan am mbaalu am,"
+awa , ko ni.
+waaji bojel Bani pecel muudum ,
+abbi fowru,
+Grandmother pay for my scalp.
+I know that you have kept back
+the fattest of the rams,
+where have you kept it ?"
+Grandmother said: "My Hyaena,
+please leave it for me,
+only that one remains for me."
+Hyaena refused.
+He said: "Grandmother,
+if you do not give me
+the ram,
+I will eat you here, now,
+now, yourself."
+Grandmother said to him: "Very well,
+go for him."
+Hyaena went to the pen -
+to the flock of sheep-
+and found the lion,
+he did not even look closely,
+but) took the rope,
+and went off pulling it,
+to take it home.
+When he was going along the road thus
+he met Friend Hare,
+and said to him: "Friend Hare,
+help drive my sheep for me."
+Well, that's what happened.
+Friend Hare took his little stick,
+and followed Hyaena.
+fowru di tami 6Soggol muudum,
+waaji bojel noon kany yii
+wondema wonaa mbaalu won nin,
+sabu immini pecel muudum kala,
+yia gite de kaandi laarta dum,
+wi yo:
+"ein, cin, cin, cin,
+na6i ko andaa,
+cin, cin, cin, cin,
+napi ko andaa,"
+fowrual wia dum:
+"he, soggu wai }
+hodum hen an lesata ni,"
+‘cin, cin, cin, cin,
+na6i ko andaa,"
+bojel wi dum:
+cin, cin, cin, cin,
+na6i ko andaa,"
+fowrual wi. dum:
+"an kam, soggu tan,"
+waaji bojel njahi,
+njahi ha mboddi.
+wi dum: "fowru, min noon
+mi do
+( {dumanina)
+mi faala sel de ladde,
+mi aranni joo."
+wi dum "awa
+' tt
+kono waaji bojel naatito
+to ladde to tan,
+dogoyi.
+woppi fowrual kany he kaandi.
+Hyaena was holding his rope.
+Friend Hare had realized
+that it was not a sheep,
+because each time he raised his
+little stick,
+he saw the eyés of the lion staring
+at him. He sang:
+"ching, ching, ching, ching,
+taking what you don't know,
+ching, ching, ching, ching,
+taking what you don't know."
+Hyaena would say to him:
+"Hey, drive !
+What are you talking about ?"
+"ching, ching, ching, ching,
+taking what you don't know."
+Little Hare went on:
+"ching, ching, ching, ching,
+taking what you don't know."
+Hyaena said to him:
+"You, just continue driving."
+Friend Hare went on,
+went on until it was far.
+Then said: "Hyaena, as for me,
+(I must)
+I must go aside to the bush (= to
+urinate etc.)
+I am coming back just now."
+Hyaena said: "All right,
+but hurry !"
+But Friend Hare, as soon as he went
+into the bush,
+ran off.
+and left Hyaena and Lion.
+Hyaenas Seek Refuge on the Rafters.
+fowrual nabi, naati. Hyaena took (Lion) and entered
+(his home).
+wi yo:"hye, Sira, Sira, He said: "Sira, Sira,
+addu jaingol, being fire,
+addu kaleera, bring the cooking pot,
+addu jaingol, bring fire,
+addu kaleera, bring the cooking pot.
+nangi mbaalu, They took the sheep,
+nangi kaandi kam, (really the Lion)
+ka66i." and tied him up."
+Sira addi ledde muudum Sira brought her wood,
+jongi fayannde muudunm, put on her pot.
+fowrual uddi dammude suudu Hyaena closed all the doors of
+muudum de fon, his house,
+kany he 6i66e muudum he and his children,
+tan he Sira, yo: and (his wife) Sira,
+hai gooto wonta don, no one else should be there
+di nyaama mbaalu muen ndu, to eat their sheep.
+ni, fowrual wi di ni So, when Hyaena was about
+hirsa kaandi tan, to cut the throat of the lion,
+kaandi diwi, siripi, Lion sprang up,
+pari dumen helde daade kaen and was about the break all their
+fou.
+kaen fou ndiwi, dumanin,
+to kollo suudu to,
+nangi to kollo suudu to,
+6i6be yo, Sira yo,
+fowru yo, fou.
+necks.
+They all flew up
+to the rafters of the house.
+and hung on to the rafters.
+the children, Sira,
+Hyaena, all of them.
+awa ko ni, kaandi joodi ,
+fadi,
+ni cukalony kony , cukale
+fouru noodngel kala,
+wi dum: "he ba, mi noodi ,"
+fowrual wia yo:
+"ngo noodi han,
+ngo nooda, fukki.
+riidi han,
+suudu hanka."
+(repeated)
+wi dum yo: “nange de,
+kala njando do han,
+ko an anndi,"
+ni "ngo noodi han,
+NEO nooda, fukXki ,
+riidi han,
+suudu hanka,"
+cukalony fowrual kaen fou
+njaniri gootel, gootel
+kaandi heli daande.
+gootel gootel ha kuu6i,
+heddi Sira tan,
+kany he fowru,.
+kaandi di joodi.
+dumen fadi-
+ngo ynoodi han, nooda,
+fukki riidi han,
+suudu hanka,"
+Well that was the situation. Lion
+sat down and waited.
+So the children, as each
+of the hyaena's children became tired
+he would say: "Hey, father, I am tire
+Hyaena would reply:
+"When this (hand) gets tired,
+and this (hand) gets tired, fail,
+and fart,
+and the house will have a cloud of
+dust."
+He said: "You had better hold on.
+Whoever falls,
+will know about it (=will be in troub
+So: "When this hand) gets tired,
+and this hand gets tired, fall,
+and fart,
+and the house will have a cloud
+of dust."
+The children of Hyaena
+fell one by one.
+Lion broke their necks,
+one by one until they were finished.
+There remained only Sira
+and Hyaena.
+Lion was sitting,
+waiting for them.
+Sira (said)
+"When this (hand) gets tired,
+(and this) gets tired.
+fall, and fart,
+the house will be clouded with dust.
+Sira fudi noodde
+kankala,
+juude de fiu noodi.
+fowru wia dum:
+"Sira si a dalti han,
+ko an anndi de,"
+hingal Sjra waawaani
+dumanin de, dalti.
+dalti tan,
+kaandi he.i daande muudum,
+joodi, fadi fowru,
+fowrual nangiri ngoodo junngo
+ha Booyi.
+nangira ngoodo,.
+nego nanngi han, ngo nangat ,
+ngo noodi han,
+ngo nooda, fukki, (?)
+riidi han, suudu hanka ,
+noon tan, noon tan, ha 6ooyi.
+hingal fowrual waawaani
+nangude , daltoyi tan,
+furti dogdu, furti dogdu,
+teeli dammugal neal,
+kaandi abbi,
+Ssiko waawaani dum nangoyde,
+awa ko ni,
+fowrual wi yo:
+"waaji bojel wadi ,
+haalanaa no kam,"
+Sira began to be exhausted
+herself.
+Her hands were all exhausted.
+Hyaena would say to her:
+"Sira, if you let go,
+you will know about it."
+After a while Sira could not
+hold,and let go.
+As soon as she let go,
+Lion broke her neck,
+and sat down, and waited for Hyaena.
+Hyaena held with one hand,
+for a long time.
+then held with the other,
+held with one, then the other,
+one would tire,
+then the other,
+he farted, the house was clouded
+with dust. and so on and on for a long
+time, until finally Hyaena could not
+hold on , As soon as he let go,
+he rushed around, rushed around,
+and jumped over the door.
+Lion followed,
+but could not catch him.
+Hyaena said:
+"Friend Hare is to blame,
+because) he did not tell me."
+wi yo: "si nangi waaji bojel He said: If I catch Little Hare,
+mi warat dum, defa dum, I will kill him, cook him,
+dyakkat," and chew him up."
+Hvyaena and the Dead Dog.
+no yahi noon ni, So as he was going off,
+tawi rawaandu maay no. he found a dog that had died.
+dyi'e muudum fou di nin his bones were all
+ciinyii he naange he, bared in the sun,
+fowrual wi yo ndu rawaandu Hyaena thought that dog
+di nin dum jala, (1) was laughing at him.
+bani legei, He took a big stick,
+leemi rawaandu ndu. and beat the dog,
+leemi ndeyen dyi'e, beat the bones,
+ha ngonti leidi, until they became dust.
+(1) It is the exposed teeth that Hyaena thinks are laughing at him.
+Hyaena Catches Little Hare- Hare Escapes by Being Thrown into the Dew
+yahi laawol, Hyaena) went on his way,
+da6boyi waaji bojel,. going to look for Friend Hare.
+mbo hauri kala lamdo dum Everyone he met, he would ask him
+ho a yiianaani kam waaji bojel, if he had seen Friend Hare.
+6en mbia dum yo: They would tell him:
+"waaji bojel Sooyaani "Friend Hare, it is not long
+ko nji mi um , since I saw him,
+yauti no," but he has gone on."
+yaha, kala mbo yiti, He went off, each person he saw,
+lamdo ho a yiiani waaji he would ask if they had seen
+bojel, Friend Hare.
+on wia : "hani." They would say: "No."
+awa , waaji bojel nanoyi Well, Friend Hare got to hear
+wondema
+fowrual di dum da6ba.
+bani gurel, gurel mbeewa ,
+boorni, ari,
+haurintini he fowru,
+fowru wia dum,
+"he, ho an a yiianaani kam
+waaji bojel
+(speaks in a disguised voice)
+"mi yiaani dum de.
+(mi sikku tan),
+anndu noon, waaji bojel,
+mi yiaani dum ,
+mi sikku tan han fou,
+mi yiaani waaji bojel."
+nii, fowrual yahoyi,
+ha 6Sooyi tan,
+anndi wondema pelet,
+ko waaji bojel yii no,
+ko waaji bojel hauru no,
+di 6oorni nguru,
+tan ruttiti, ruttiti tan,
+piirti.,
+ha nangoyi waaji bojel titi.
+that Hyaena was looking for him.
+So) he took a goat skin,
+put it on, and came back,
+and met Hyaena again.
+Hyaena said to him:
+"Hey, have you seen
+Friend Hare for me."
+Friend Hare (said):
+' T have not seen him,
+I think..
+You should know, Friend Hare, oo
+I have not seen him.
+I think however,
+I have not seen Friend Hare."
+So Hyaena went on,
+for a long time,
+until he realised,
+it was Friend Hare he had seen-
+that it was Friend Hare he had met
+with a skin on.
+So he returned,
+piirti,
+until he caught up with Friend Hare
+again.
+6airi nangi wsaji bojel,
+"han, han mi dyakkat ma,"
+wi dum yo: "kono noon dode
+mi dyakkude ma,
+mi warirat ma no nganndu da
+no 6burirta muide ni.
+ko noon mbarira ma mi,
+joo joo °, mido anndi ko
+mbada mi."
+Sani waaji bajel.
+ha66i dum ha tiidi,
+addoyi ledde.
+addoyi kaleera,
+wadi jaingii molanteengi Alla,
+waaji bojel wi dum yo:
+"he fouru am,
+Si a wara kam han,
+wad am to jaingol to, kono
+wota wad am he sawawere muk,"
+wi dum yo: "tinno , ba am,
+tinno, ba am, tinno mi jejima.
+wota na wad am he sawawere,
+Sawawere wara kam,
+mi siuta sawawere,
+wad am to jaingol to,
+Siko wota wad am he sawawere,"
+awa ,ko ni.
+fowrual wii dum yo:
+"ko Surda any de ko,
+When he caught Friend Hare,
+He said to him:
+"Now, now I will eat you up,"
+He said: "But before
+I eat you,
+I will kill you in the most
+painful way you know.
+It is in this way I will kill you.
+Now, I know
+what I will do."
+He took Friend Hare
+tied him tight,
+brought firewood,
+brought a cooking pot,
+made a very hot fire.
+Friend Hare said to him,
+“Hey, my Hyaena,
+if you have to kill me,
+put me in the fire, but
+don't ever put me in the dew."
+He said: "Please, my father,
+please, my father, please, I beg you.
+don't put me in the dew,
+the dew will kill me.
+I am scared of the dew.
+Put me in the fire,
+but don't put me in the dew."
+So, that was the situation.
+Hyaena said to him:
+“What you hate most,
+ko dum mbadat ma mi." I will do that to you."
+nangi waaji bojel. He took Friend Hare,
+firti dum tan, loosened him,
+naattini dum to sawawere to, put him into the dew.
+naattini dum to sawawere to As soon as he had put him in the dew,
+tan,
+waaji bojel fidditi tan, Friend Hare brushed himself off,
+Siripi tc dou, jumped up,
+dogi, yahi. and ran off.
+daroyi to, wi dum: He stopped, and said:
+"he waaji fowru, ho an @ "Hey, Friend Hyaena, have you
+yeejiti forgotten.
+min ko he sawawere njibina mi." it was in the dew I was born."
+dogoyi, woppi don He ran off, and left
+fowrual, Hyaena behind.
+fowrual tai di loosi, loobi, Hyaena was very, very angry,
+loofi, looBi ha...
+wi yo: "Si Alla ja6i, and said "If God wills,
+nangat waaji bojel, I will catch Friend Hare,
+Si nangi dum , han, When I catch hin,
+heltat dyiony muudum kony fou, I will break all his little bones,
+dyakka dum, and chew him up."
+awa ko ni, Well, that's the way it was.
+ngol
+/taalol foti fotondoroc, The tale is completely finished.
+taalol dimaale, A tale of lies,
+di na yaha, There it is going away,
+di na arta, There it is coming back.
+(Washington, D.C. 1975)
+sept.
+Many of the motifs are found in Wolof stories -
+e.g. In Rene Guillot: Contes d'Afrique. 1933,
+-Hare escapes by being thrown into the dew. p.13
+-Hyaena bites hare to make him reveal secret.p.11
+-Hyaena encounters dead dog (illustration).
+Also in : L.Senghor and A. Sadji: La belle histoire de Leuk-Le-Lievre. 1953.
+-Hyaena's family try to escape by hanging
+-Baobab tree that opens and closes on command pp.60- 61.
+From the Bambara - Moussa Travele: Petit Dictionnaire Francais-Bambara
+et Bambara-Francais, Paris. 1944.
+-Hare escapes by being thrown into the dew. p. 276.
+Birago Diop: Les Nouveaux Contes d'Amadou Koumba. (Wolof) has a story-
+(Les Deux Genres), pp. 127-140, in which hyaena take$ his mother-in-law's
+animals, lion helps her, and hyaena's family try to escape by hanging
+on to branches.
